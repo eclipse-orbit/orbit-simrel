@@ -3,7 +3,7 @@
 <target name="Maven" sequenceNumber="1">
   <locations>
     <location includeDependencyDepth="none" includeDependencyScopes="compile" includeSource="true" missingManifest="error" type="Maven">
-      <feature id="org.eclipse.orbit.maven.osgi.all" label="Orbit Maven OSGi All" provider-name="Eclipse Orbit" version="4.42.0.v20261201-1000">
+      <feature id="org.eclipse.orbit.maven.osgi.all" label="Orbit Maven OSGi All" provider-name="Eclipse Orbit" version="4.42.0.v20261202-1000">
         <description>This feature's dependencies are pulled directly from Maven central.</description>
         <copyright>
 Copyright (c) 2026 Eclipse contributors and others.
@@ -16,7 +16,7 @@ https://www.eclipse.org/legal/epl-2.0/
 SPDX-License-Identifier: EPL-2.0
         </copyright>
         <license url="https://www.eclipse.org/legal/epl-2.0/"/>
-        <!-- SHA1 0db06ac6c5b577a0f1fea94f73fe266560a9546f -->
+        <!-- SHA1 d820e0a66360d035b885626a6caa2977df086a32 -->
       </feature>
       <dependencies>
         <dependency>
@@ -935,7 +935,7 @@ SPDX-License-Identifier: EPL-2.0
         <dependency>
           <groupId>jaxen</groupId>
           <artifactId>jaxen</artifactId>
-          <version>2.0.6</version>
+          <version>2.1.0</version>
           <type>jar</type>
         </dependency>
         <dependency>
