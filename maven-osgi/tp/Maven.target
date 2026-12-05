@@ -3,7 +3,7 @@
 <target name="Maven" sequenceNumber="1">
   <locations>
     <location includeDependencyDepth="none" includeDependencyScopes="compile" includeSource="true" missingManifest="error" type="Maven">
-      <feature id="org.eclipse.orbit.maven.osgi.all" label="Orbit Maven OSGi All" provider-name="Eclipse Orbit" version="4.42.0.v20261202-1200">
+      <feature id="org.eclipse.orbit.maven.osgi.all" label="Orbit Maven OSGi All" provider-name="Eclipse Orbit" version="4.42.0.v20261205-1000">
         <description>This feature's dependencies are pulled directly from Maven central.</description>
         <copyright>
 Copyright (c) 2026 Eclipse contributors and others.
@@ -16,7 +16,7 @@ https://www.eclipse.org/legal/epl-2.0/
 SPDX-License-Identifier: EPL-2.0
         </copyright>
         <license url="https://www.eclipse.org/legal/epl-2.0/"/>
-        <!-- SHA1 a6c648450002b54f57ffffae8ca6c137d18a082c -->
+        <!-- SHA1 4f84f40ad78f1aadf5697b9efd049feb9c3082f0 -->
       </feature>
       <dependencies>
         <dependency>
@@ -527,61 +527,61 @@ SPDX-License-Identifier: EPL-2.0
         <dependency>
           <groupId>io.github.classgraph</groupId>
           <artifactId>classgraph</artifactId>
-          <version>5.0.2</version>
+          <version>5.0.3</version>
           <type>jar</type>
         </dependency>
         <dependency>
           <groupId>io.github.classgraph</groupId>
           <artifactId>classgraph</artifactId>
-          <version>6.0.2</version>
+          <version>6.0.3</version>
           <type>jar</type>
         </dependency>
         <dependency>
           <groupId>io.github.classgraph</groupId>
           <artifactId>classgraph-base</artifactId>
-          <version>5.0.2</version>
+          <version>5.0.3</version>
           <type>jar</type>
         </dependency>
         <dependency>
           <groupId>io.github.classgraph</groupId>
           <artifactId>classgraph-base</artifactId>
-          <version>6.0.2</version>
+          <version>6.0.3</version>
           <type>jar</type>
         </dependency>
         <dependency>
           <groupId>io.github.classgraph</groupId>
           <artifactId>classgraph-classpath</artifactId>
-          <version>5.0.2</version>
+          <version>5.0.3</version>
           <type>jar</type>
         </dependency>
         <dependency>
           <groupId>io.github.classgraph</groupId>
           <artifactId>classgraph-classpath</artifactId>
-          <version>6.0.2</version>
+          <version>6.0.3</version>
           <type>jar</type>
         </dependency>
         <dependency>
           <groupId>io.github.classgraph</groupId>
           <artifactId>classgraph-vfs</artifactId>
-          <version>5.0.2</version>
+          <version>5.0.3</version>
           <type>jar</type>
         </dependency>
         <dependency>
           <groupId>io.github.classgraph</groupId>
           <artifactId>classgraph-vfs</artifactId>
-          <version>6.0.2</version>
+          <version>6.0.3</version>
           <type>jar</type>
         </dependency>
         <dependency>
           <groupId>io.github.classgraph</groupId>
           <artifactId>classgraph-viz</artifactId>
-          <version>5.0.2</version>
+          <version>5.0.3</version>
           <type>jar</type>
         </dependency>
         <dependency>
           <groupId>io.github.classgraph</groupId>
           <artifactId>classgraph-viz</artifactId>
-          <version>6.0.2</version>
+          <version>6.0.3</version>
           <type>jar</type>
         </dependency>
         <dependency>
@@ -1163,7 +1163,7 @@ SPDX-License-Identifier: EPL-2.0
         <dependency>
           <groupId>org.apache.velocity</groupId>
           <artifactId>velocity-engine-core</artifactId>
-          <version>2.4.1</version>
+          <version>2.5</version>
           <type>jar</type>
         </dependency>
         <dependency>
@@ -1679,19 +1679,19 @@ SPDX-License-Identifier: EPL-2.0
         <dependency>
           <groupId>org.mongodb</groupId>
           <artifactId>bson</artifactId>
-          <version>5.15.0</version>
+          <version>5.16.0</version>
           <type>jar</type>
         </dependency>
         <dependency>
           <groupId>org.mongodb</groupId>
           <artifactId>mongodb-driver-core</artifactId>
-          <version>5.15.0</version>
+          <version>5.16.0</version>
           <type>jar</type>
         </dependency>
         <dependency>
           <groupId>org.mongodb</groupId>
           <artifactId>mongodb-driver-sync</artifactId>
-          <version>5.15.0</version>
+          <version>5.16.0</version>
           <type>jar</type>
         </dependency>
         <dependency>

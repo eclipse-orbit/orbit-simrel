@@ -1,8 +1,14 @@
 # Target Platform: [merged-target](https://github.com/eclipse-orbit/orbit-simrel/blob/main/maven-osgi/tp/Maven.target)
 
 ## Major Updates
+ - [com.github.librepdf](https://repo.maven.apache.org/maven2/com/github/librepdf/)
+    - [openpdf](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/) **[3.0.7](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/3.0.7)** < [4.0.0](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/4.0.0/)
+ - [io.github.toolfactory](https://repo.maven.apache.org/maven2/io/github/toolfactory/)
+    - [jvm-driver](https://repo.maven.apache.org/maven2/io/github/toolfactory/jvm-driver/) **[9.10.1](https://repo.maven.apache.org/maven2/io/github/toolfactory/jvm-driver/9.10.1)** < [10.1.1](https://repo.maven.apache.org/maven2/io/github/toolfactory/jvm-driver/10.1.1/)
  - [org.apache.tika](https://repo.maven.apache.org/maven2/org/apache/tika/)
     - [tika-core](https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/) **[3.4.0](https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/3.4.0)** < [4.2.0](https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/4.2.0/)
+ - [org.burningwave](https://repo.maven.apache.org/maven2/org/burningwave/)
+    - [jvm-driver](https://repo.maven.apache.org/maven2/org/burningwave/jvm-driver/) **[8.21.0](https://repo.maven.apache.org/maven2/org/burningwave/jvm-driver/8.21.0)** < [9.0.1](https://repo.maven.apache.org/maven2/org/burningwave/jvm-driver/9.0.1/)
 
 ## Content
  - [args4j](https://repo.maven.apache.org/maven2/args4j/)
@@ -58,12 +64,12 @@
     - [jnr-posix](https://repo.maven.apache.org/maven2/com/github/jnr/jnr-posix/) **[3.2.9](https://repo.maven.apache.org/maven2/com/github/jnr/jnr-posix/3.2.9)**
     - [jnr-unixsocket](https://repo.maven.apache.org/maven2/com/github/jnr/jnr-unixsocket/) **[0.39.10](https://repo.maven.apache.org/maven2/com/github/jnr/jnr-unixsocket/0.39.10)**
  - [com.github.librepdf](https://repo.maven.apache.org/maven2/com/github/librepdf/)
-    - [openpdf](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/) **[3.0.6](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/3.0.6)**
+    - [openpdf](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/) **[3.0.7](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/3.0.7)**
  - [com.github.mwiede](https://repo.maven.apache.org/maven2/com/github/mwiede/)
-    - [jsch](https://repo.maven.apache.org/maven2/com/github/mwiede/jsch/) **[2.28.8](https://repo.maven.apache.org/maven2/com/github/mwiede/jsch/2.28.8)**
+    - [jsch](https://repo.maven.apache.org/maven2/com/github/mwiede/jsch/) **[2.28.9](https://repo.maven.apache.org/maven2/com/github/mwiede/jsch/2.28.9)**
  - [com.github.oshi](https://repo.maven.apache.org/maven2/com/github/oshi/)
-    - [oshi-common](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-common/) **[7.8.0](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-common/7.8.0)**
-    - [oshi-core](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-core/) **[7.8.0](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-core/7.8.0)**
+    - [oshi-common](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-common/) **[7.8.1](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-common/7.8.1)**
+    - [oshi-core](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-core/) **[7.8.1](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-core/7.8.1)**
  - [com.github.weisj](https://repo.maven.apache.org/maven2/com/github/weisj/)
     - [jsvg](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg/) **[2.2.0](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg/2.2.0)**
     - [jsvg-slf4j](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg-slf4j/) **[2.2.0](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg-slf4j/2.2.0)**
@@ -135,16 +141,16 @@
  - [dnsjava](https://repo.maven.apache.org/maven2/dnsjava/)
     - [dnsjava](https://repo.maven.apache.org/maven2/dnsjava/dnsjava/) **[3.7.1](https://repo.maven.apache.org/maven2/dnsjava/dnsjava/3.7.1)**
  - [io.github.classgraph](https://repo.maven.apache.org/maven2/io/github/classgraph/)
-    - [classgraph](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/) **[5.0.2](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/5.0.2)**
-    - [classgraph](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/) **[6.0.2](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/6.0.2)**
-    - [classgraph-base](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-base/) **[5.0.2](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-base/5.0.2)**
-    - [classgraph-base](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-base/) **[6.0.2](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-base/6.0.2)**
-    - [classgraph-classpath](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-classpath/) **[5.0.2](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-classpath/5.0.2)**
-    - [classgraph-classpath](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-classpath/) **[6.0.2](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-classpath/6.0.2)**
-    - [classgraph-vfs](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-vfs/) **[5.0.2](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-vfs/5.0.2)**
-    - [classgraph-vfs](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-vfs/) **[6.0.2](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-vfs/6.0.2)**
-    - [classgraph-viz](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-viz/) **[5.0.2](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-viz/5.0.2)**
-    - [classgraph-viz](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-viz/) **[6.0.2](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-viz/6.0.2)**
+    - [classgraph](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/) **[5.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/5.0.3)**
+    - [classgraph](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/) **[6.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/6.0.3)**
+    - [classgraph-base](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-base/) **[5.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-base/5.0.3)**
+    - [classgraph-base](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-base/) **[6.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-base/6.0.3)**
+    - [classgraph-classpath](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-classpath/) **[5.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-classpath/5.0.3)**
+    - [classgraph-classpath](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-classpath/) **[6.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-classpath/6.0.3)**
+    - [classgraph-vfs](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-vfs/) **[5.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-vfs/5.0.3)**
+    - [classgraph-vfs](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-vfs/) **[6.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-vfs/6.0.3)**
+    - [classgraph-viz](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-viz/) **[5.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-viz/5.0.3)**
+    - [classgraph-viz](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-viz/) **[6.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-viz/6.0.3)**
  - [io.github.toolfactory](https://repo.maven.apache.org/maven2/io/github/toolfactory/)
     - [jvm-driver](https://repo.maven.apache.org/maven2/io/github/toolfactory/jvm-driver/) **[9.10.1](https://repo.maven.apache.org/maven2/io/github/toolfactory/jvm-driver/9.10.1)**
     - [narcissus](https://repo.maven.apache.org/maven2/io/github/toolfactory/narcissus/) **[1.0.14](https://repo.maven.apache.org/maven2/io/github/toolfactory/narcissus/1.0.14)**
@@ -228,7 +234,7 @@
  - [javax.servlet.jsp](https://repo.maven.apache.org/maven2/javax/servlet/jsp/)
     - [javax.servlet.jsp-api](https://repo.maven.apache.org/maven2/javax/servlet/jsp/javax.servlet.jsp-api/) **[2.3.3](https://repo.maven.apache.org/maven2/javax/servlet/jsp/javax.servlet.jsp-api/2.3.3)**
  - [jaxen](https://repo.maven.apache.org/maven2/jaxen/)
-    - [jaxen](https://repo.maven.apache.org/maven2/jaxen/jaxen/) **[2.0.6](https://repo.maven.apache.org/maven2/jaxen/jaxen/2.0.6)**
+    - [jaxen](https://repo.maven.apache.org/maven2/jaxen/jaxen/) **[2.1.0](https://repo.maven.apache.org/maven2/jaxen/jaxen/2.1.0)**
  - [lpg.runtime](https://repo.maven.apache.org/maven2/lpg/runtime/)
     - [java](https://repo.maven.apache.org/maven2/lpg/runtime/java/) **[2.0.17-v201004271640](https://repo.maven.apache.org/maven2/lpg/runtime/java/2.0.17-v201004271640)**
  - [net.bytebuddy](https://repo.maven.apache.org/maven2/net/bytebuddy/)
@@ -279,7 +285,7 @@
  - [org.apache.tika](https://repo.maven.apache.org/maven2/org/apache/tika/)
     - [tika-core](https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/) **[3.4.0](https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/3.4.0)**
  - [org.apache.velocity](https://repo.maven.apache.org/maven2/org/apache/velocity/)
-    - [velocity-engine-core](https://repo.maven.apache.org/maven2/org/apache/velocity/velocity-engine-core/) **[2.4.1](https://repo.maven.apache.org/maven2/org/apache/velocity/velocity-engine-core/2.4.1)**
+    - [velocity-engine-core](https://repo.maven.apache.org/maven2/org/apache/velocity/velocity-engine-core/) **[2.5](https://repo.maven.apache.org/maven2/org/apache/velocity/velocity-engine-core/2.5)**
  - [org.apiguardian](https://repo.maven.apache.org/maven2/org/apiguardian/)
     - [apiguardian-api](https://repo.maven.apache.org/maven2/org/apiguardian/apiguardian-api/) **[1.1.2](https://repo.maven.apache.org/maven2/org/apiguardian/apiguardian-api/1.1.2)**
  - [org.assertj](https://repo.maven.apache.org/maven2/org/assertj/)
@@ -324,7 +330,7 @@
  - [org.eclipse.jetty.toolchain](https://repo.maven.apache.org/maven2/org/eclipse/jetty/toolchain/)
     - [jetty-servlet-api](https://repo.maven.apache.org/maven2/org/eclipse/jetty/toolchain/jetty-servlet-api/) **[4.0.9](https://repo.maven.apache.org/maven2/org/eclipse/jetty/toolchain/jetty-servlet-api/4.0.9)**
  - [org.eclipse.lemminx](https://repo.eclipse.org/service/rest/repository/browse/lemminx-maven2-releases/org/eclipse/lemminx/)
-    - [org.eclipse.lemminx](https://repo.eclipse.org/service/rest/repository/browse/lemminx-maven2-releases/org/eclipse/lemminx/org.eclipse.lemminx/) **[0.31.2](https://repo.eclipse.org/service/rest/repository/browse/lemminx-maven2-releases/org/eclipse/lemminx/org.eclipse.lemminx/0.31.2)** - *uber*
+    - [org.eclipse.lemminx](https://repo.eclipse.org/service/rest/repository/browse/lemminx-maven2-releases/org/eclipse/lemminx/org.eclipse.lemminx/) **[0.40.0](https://repo.eclipse.org/service/rest/repository/browse/lemminx-maven2-releases/org/eclipse/lemminx/org.eclipse.lemminx/0.40.0)** - *uber*
  - [org.freemarker](https://repo.maven.apache.org/maven2/org/freemarker/)
     - [freemarker](https://repo.maven.apache.org/maven2/org/freemarker/freemarker/) **[2.3.35](https://repo.maven.apache.org/maven2/org/freemarker/freemarker/2.3.35)**
  - [org.glassfish](https://repo.maven.apache.org/maven2/org/glassfish/)
@@ -371,39 +377,39 @@
  - [org.jsoup](https://repo.maven.apache.org/maven2/org/jsoup/)
     - [jsoup](https://repo.maven.apache.org/maven2/org/jsoup/jsoup/) **[1.24.1](https://repo.maven.apache.org/maven2/org/jsoup/jsoup/1.24.1)**
  - [org.junit.jupiter](https://repo.maven.apache.org/maven2/org/junit/jupiter/)
-    - [junit-jupiter-api](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/) **[5.14.4](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/5.14.4)**
+    - [junit-jupiter-api](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/) **[5.14.5](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/5.14.5)**
     - [junit-jupiter-api](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/) **[6.1.3](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/6.1.3)**
-    - [junit-jupiter-engine](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-engine/) **[5.14.4](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-engine/5.14.4)**
+    - [junit-jupiter-engine](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-engine/) **[5.14.5](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-engine/5.14.5)**
     - [junit-jupiter-engine](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-engine/) **[6.1.3](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-engine/6.1.3)**
-    - [junit-jupiter-migrationsupport](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-migrationsupport/) **[5.14.4](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-migrationsupport/5.14.4)**
+    - [junit-jupiter-migrationsupport](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-migrationsupport/) **[5.14.5](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-migrationsupport/5.14.5)**
     - [junit-jupiter-migrationsupport](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-migrationsupport/) **[6.1.3](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-migrationsupport/6.1.3)**
-    - [junit-jupiter-params](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-params/) **[5.14.4](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-params/5.14.4)**
+    - [junit-jupiter-params](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-params/) **[5.14.5](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-params/5.14.5)**
     - [junit-jupiter-params](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-params/) **[6.1.3](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-params/6.1.3)**
  - [org.junit.platform](https://repo.maven.apache.org/maven2/org/junit/platform/)
-    - [junit-platform-commons](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/) **[1.14.4](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/1.14.4)**
+    - [junit-platform-commons](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/) **[1.14.5](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/1.14.5)**
     - [junit-platform-commons](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/) **[6.1.3](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/6.1.3)**
-    - [junit-platform-engine](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/) **[1.14.4](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/1.14.4)**
+    - [junit-platform-engine](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/) **[1.14.5](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/1.14.5)**
     - [junit-platform-engine](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/) **[6.1.3](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/6.1.3)**
-    - [junit-platform-launcher](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/) **[1.14.4](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.14.4)**
+    - [junit-platform-launcher](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/) **[1.14.5](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.14.5)**
     - [junit-platform-launcher](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/) **[6.1.3](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/6.1.3)**
-    - [junit-platform-runner](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-runner/) **[1.14.4](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-runner/1.14.4)**
-    - [junit-platform-suite-api](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-suite-api/) **[1.14.4](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-suite-api/1.14.4)**
+    - [junit-platform-runner](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-runner/) **[1.14.5](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-runner/1.14.5)**
+    - [junit-platform-suite-api](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-suite-api/) **[1.14.5](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-suite-api/1.14.5)**
     - [junit-platform-suite-api](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-suite-api/) **[6.1.3](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-suite-api/6.1.3)**
-    - [junit-platform-suite-commons](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-suite-commons/) **[1.14.4](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-suite-commons/1.14.4)**
-    - [junit-platform-suite-engine](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-suite-engine/) **[1.14.4](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-suite-engine/1.14.4)**
+    - [junit-platform-suite-commons](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-suite-commons/) **[1.14.5](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-suite-commons/1.14.5)**
+    - [junit-platform-suite-engine](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-suite-engine/) **[1.14.5](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-suite-engine/1.14.5)**
     - [junit-platform-suite-engine](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-suite-engine/) **[6.1.3](https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-suite-engine/6.1.3)**
  - [org.junit.vintage](https://repo.maven.apache.org/maven2/org/junit/vintage/)
-    - [junit-vintage-engine](https://repo.maven.apache.org/maven2/org/junit/vintage/junit-vintage-engine/) **[5.14.4](https://repo.maven.apache.org/maven2/org/junit/vintage/junit-vintage-engine/5.14.4)**
+    - [junit-vintage-engine](https://repo.maven.apache.org/maven2/org/junit/vintage/junit-vintage-engine/) **[5.14.5](https://repo.maven.apache.org/maven2/org/junit/vintage/junit-vintage-engine/5.14.5)**
     - [junit-vintage-engine](https://repo.maven.apache.org/maven2/org/junit/vintage/junit-vintage-engine/) **[6.1.3](https://repo.maven.apache.org/maven2/org/junit/vintage/junit-vintage-engine/6.1.3)**
  - [org.mandas](https://repo.maven.apache.org/maven2/org/mandas/)
     - [docker-client](https://repo.maven.apache.org/maven2/org/mandas/docker-client/) **[11.0.3](https://repo.maven.apache.org/maven2/org/mandas/docker-client/11.0.3)**
  - [org.mockito](https://repo.maven.apache.org/maven2/org/mockito/)
-    - [mockito-core](https://repo.maven.apache.org/maven2/org/mockito/mockito-core/) **[5.24.0](https://repo.maven.apache.org/maven2/org/mockito/mockito-core/5.24.0)**
-    - [mockito-junit-jupiter](https://repo.maven.apache.org/maven2/org/mockito/mockito-junit-jupiter/) **[5.24.0](https://repo.maven.apache.org/maven2/org/mockito/mockito-junit-jupiter/5.24.0)**
+    - [mockito-core](https://repo.maven.apache.org/maven2/org/mockito/mockito-core/) **[5.25.0](https://repo.maven.apache.org/maven2/org/mockito/mockito-core/5.25.0)**
+    - [mockito-junit-jupiter](https://repo.maven.apache.org/maven2/org/mockito/mockito-junit-jupiter/) **[5.25.0](https://repo.maven.apache.org/maven2/org/mockito/mockito-junit-jupiter/5.25.0)**
  - [org.mongodb](https://repo.maven.apache.org/maven2/org/mongodb/)
-    - [bson](https://repo.maven.apache.org/maven2/org/mongodb/bson/) **[5.15.0](https://repo.maven.apache.org/maven2/org/mongodb/bson/5.15.0)**
-    - [mongodb-driver-core](https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-core/) **[5.15.0](https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-core/5.15.0)**
-    - [mongodb-driver-sync](https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-sync/) **[5.15.0](https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-sync/5.15.0)**
+    - [bson](https://repo.maven.apache.org/maven2/org/mongodb/bson/) **[5.16.0](https://repo.maven.apache.org/maven2/org/mongodb/bson/5.16.0)**
+    - [mongodb-driver-core](https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-core/) **[5.16.0](https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-core/5.16.0)**
+    - [mongodb-driver-sync](https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-sync/) **[5.16.0](https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-sync/5.16.0)**
  - [org.mortbay.jasper](https://repo.maven.apache.org/maven2/org/mortbay/jasper/)
     - [mortbay-apache-el](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-el/) **[9.0.124](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-el/9.0.124)**
     - [mortbay-apache-el](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-el/) **[10.1.62](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-el/10.1.62)**

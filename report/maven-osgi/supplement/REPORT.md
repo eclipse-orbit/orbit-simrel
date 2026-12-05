@@ -1,6 +1,8 @@
 # Target Platform: [supplement](https://raw.githubusercontent.com/eclipse-orbit/orbit-simrel/main/maven-osgi/tp/other/MavenSupplement.target)
 
 ## Major Updates
+ - [com.github.librepdf](https://repo.maven.apache.org/maven2/com/github/librepdf/)
+    - [openpdf](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/) **[3.0.7](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/3.0.7)** < [4.0.0](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/4.0.0/)
  - [org.apache.tika](https://repo.maven.apache.org/maven2/org/apache/tika/)
     - [tika-core](https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/) **[3.4.0](https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/3.4.0)** < [4.2.0](https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/4.2.0/)
 
@@ -38,12 +40,12 @@
     - [jnr-posix](https://repo.maven.apache.org/maven2/com/github/jnr/jnr-posix/) **[3.2.9](https://repo.maven.apache.org/maven2/com/github/jnr/jnr-posix/3.2.9)**
     - [jnr-unixsocket](https://repo.maven.apache.org/maven2/com/github/jnr/jnr-unixsocket/) **[0.39.10](https://repo.maven.apache.org/maven2/com/github/jnr/jnr-unixsocket/0.39.10)**
  - [com.github.librepdf](https://repo.maven.apache.org/maven2/com/github/librepdf/)
-    - [openpdf](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/) **[3.0.6](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/3.0.6)**
+    - [openpdf](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/) **[3.0.7](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/3.0.7)**
  - [com.github.mwiede](https://repo.maven.apache.org/maven2/com/github/mwiede/)
-    - [jsch](https://repo.maven.apache.org/maven2/com/github/mwiede/jsch/) **[2.28.8](https://repo.maven.apache.org/maven2/com/github/mwiede/jsch/2.28.8)**
+    - [jsch](https://repo.maven.apache.org/maven2/com/github/mwiede/jsch/) **[2.28.9](https://repo.maven.apache.org/maven2/com/github/mwiede/jsch/2.28.9)**
  - [com.github.oshi](https://repo.maven.apache.org/maven2/com/github/oshi/)
-    - [oshi-common](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-common/) **[7.8.0](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-common/7.8.0)**
-    - [oshi-core](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-core/) **[7.8.0](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-core/7.8.0)**
+    - [oshi-common](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-common/) **[7.8.1](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-common/7.8.1)**
+    - [oshi-core](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-core/) **[7.8.1](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-core/7.8.1)**
  - [com.github.weisj](https://repo.maven.apache.org/maven2/com/github/weisj/)
     - [jsvg-slf4j](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg-slf4j/) **[2.2.0](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg-slf4j/2.2.0)**
     - [jsvg-systemlogger](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg-systemlogger/) **[2.2.0](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg-systemlogger/2.2.0)**
@@ -94,16 +96,16 @@
  - [dnsjava](https://repo.maven.apache.org/maven2/dnsjava/)
     - [dnsjava](https://repo.maven.apache.org/maven2/dnsjava/dnsjava/) **[3.7.1](https://repo.maven.apache.org/maven2/dnsjava/dnsjava/3.7.1)**
  - [io.github.classgraph](https://repo.maven.apache.org/maven2/io/github/classgraph/)
-    - [classgraph](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/) **[5.0.2](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/5.0.2)**
-    - [classgraph](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/) **[6.0.2](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/6.0.2)**
-    - [classgraph-base](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-base/) **[5.0.2](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-base/5.0.2)**
-    - [classgraph-base](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-base/) **[6.0.2](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-base/6.0.2)**
-    - [classgraph-classpath](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-classpath/) **[5.0.2](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-classpath/5.0.2)**
-    - [classgraph-classpath](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-classpath/) **[6.0.2](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-classpath/6.0.2)**
-    - [classgraph-vfs](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-vfs/) **[5.0.2](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-vfs/5.0.2)**
-    - [classgraph-vfs](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-vfs/) **[6.0.2](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-vfs/6.0.2)**
-    - [classgraph-viz](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-viz/) **[5.0.2](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-viz/5.0.2)**
-    - [classgraph-viz](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-viz/) **[6.0.2](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-viz/6.0.2)**
+    - [classgraph](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/) **[5.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/5.0.3)**
+    - [classgraph](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/) **[6.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/6.0.3)**
+    - [classgraph-base](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-base/) **[5.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-base/5.0.3)**
+    - [classgraph-base](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-base/) **[6.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-base/6.0.3)**
+    - [classgraph-classpath](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-classpath/) **[5.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-classpath/5.0.3)**
+    - [classgraph-classpath](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-classpath/) **[6.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-classpath/6.0.3)**
+    - [classgraph-vfs](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-vfs/) **[5.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-vfs/5.0.3)**
+    - [classgraph-vfs](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-vfs/) **[6.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-vfs/6.0.3)**
+    - [classgraph-viz](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-viz/) **[5.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-viz/5.0.3)**
+    - [classgraph-viz](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-viz/) **[6.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-viz/6.0.3)**
  - [jakarta.activation](https://repo.maven.apache.org/maven2/jakarta/activation/)
     - [jakarta.activation-api](https://repo.maven.apache.org/maven2/jakarta/activation/jakarta.activation-api/) **[1.2.2](https://repo.maven.apache.org/maven2/jakarta/activation/jakarta.activation-api/1.2.2)**
     - [jakarta.activation-api](https://repo.maven.apache.org/maven2/jakarta/activation/jakarta.activation-api/) **[2.1.4](https://repo.maven.apache.org/maven2/jakarta/activation/jakarta.activation-api/2.1.4)**
@@ -178,7 +180,7 @@
     - [javax.servlet-api](https://repo.maven.apache.org/maven2/javax/servlet/javax.servlet-api/) **[3.1.0](https://repo.maven.apache.org/maven2/javax/servlet/javax.servlet-api/3.1.0)**
     - [javax.servlet-api](https://repo.maven.apache.org/maven2/javax/servlet/javax.servlet-api/) **[4.0.1](https://repo.maven.apache.org/maven2/javax/servlet/javax.servlet-api/4.0.1)**
  - [jaxen](https://repo.maven.apache.org/maven2/jaxen/)
-    - [jaxen](https://repo.maven.apache.org/maven2/jaxen/jaxen/) **[2.0.6](https://repo.maven.apache.org/maven2/jaxen/jaxen/2.0.6)**
+    - [jaxen](https://repo.maven.apache.org/maven2/jaxen/jaxen/) **[2.1.0](https://repo.maven.apache.org/maven2/jaxen/jaxen/2.1.0)**
  - [lpg.runtime](https://repo.maven.apache.org/maven2/lpg/runtime/)
     - [java](https://repo.maven.apache.org/maven2/lpg/runtime/java/) **[2.0.17-v201004271640](https://repo.maven.apache.org/maven2/lpg/runtime/java/2.0.17-v201004271640)**
  - [org.antlr](https://repo.maven.apache.org/maven2/org/antlr/)
@@ -213,7 +215,7 @@
  - [org.apache.tika](https://repo.maven.apache.org/maven2/org/apache/tika/)
     - [tika-core](https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/) **[3.4.0](https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/3.4.0)**
  - [org.apache.velocity](https://repo.maven.apache.org/maven2/org/apache/velocity/)
-    - [velocity-engine-core](https://repo.maven.apache.org/maven2/org/apache/velocity/velocity-engine-core/) **[2.4.1](https://repo.maven.apache.org/maven2/org/apache/velocity/velocity-engine-core/2.4.1)**
+    - [velocity-engine-core](https://repo.maven.apache.org/maven2/org/apache/velocity/velocity-engine-core/) **[2.5](https://repo.maven.apache.org/maven2/org/apache/velocity/velocity-engine-core/2.5)**
  - [org.codehaus.woodstox](https://repo.maven.apache.org/maven2/org/codehaus/woodstox/)
     - [stax2-api](https://repo.maven.apache.org/maven2/org/codehaus/woodstox/stax2-api/) **[4.3.2](https://repo.maven.apache.org/maven2/org/codehaus/woodstox/stax2-api/4.3.2)**
  - [org.commonmark](https://repo.maven.apache.org/maven2/org/commonmark/)
@@ -277,11 +279,11 @@
  - [org.mandas](https://repo.maven.apache.org/maven2/org/mandas/)
     - [docker-client](https://repo.maven.apache.org/maven2/org/mandas/docker-client/) **[11.0.3](https://repo.maven.apache.org/maven2/org/mandas/docker-client/11.0.3)**
  - [org.mockito](https://repo.maven.apache.org/maven2/org/mockito/)
-    - [mockito-junit-jupiter](https://repo.maven.apache.org/maven2/org/mockito/mockito-junit-jupiter/) **[5.24.0](https://repo.maven.apache.org/maven2/org/mockito/mockito-junit-jupiter/5.24.0)**
+    - [mockito-junit-jupiter](https://repo.maven.apache.org/maven2/org/mockito/mockito-junit-jupiter/) **[5.25.0](https://repo.maven.apache.org/maven2/org/mockito/mockito-junit-jupiter/5.25.0)**
  - [org.mongodb](https://repo.maven.apache.org/maven2/org/mongodb/)
-    - [bson](https://repo.maven.apache.org/maven2/org/mongodb/bson/) **[5.15.0](https://repo.maven.apache.org/maven2/org/mongodb/bson/5.15.0)**
-    - [mongodb-driver-core](https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-core/) **[5.15.0](https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-core/5.15.0)**
-    - [mongodb-driver-sync](https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-sync/) **[5.15.0](https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-sync/5.15.0)**
+    - [bson](https://repo.maven.apache.org/maven2/org/mongodb/bson/) **[5.16.0](https://repo.maven.apache.org/maven2/org/mongodb/bson/5.16.0)**
+    - [mongodb-driver-core](https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-core/) **[5.16.0](https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-core/5.16.0)**
+    - [mongodb-driver-sync](https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-sync/) **[5.16.0](https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-sync/5.16.0)**
  - [org.mortbay.jasper](https://repo.maven.apache.org/maven2/org/mortbay/jasper/)
     - [mortbay-apache-el](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-el/) **[9.0.124](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-el/9.0.124)**
     - [mortbay-apache-el](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-el/) **[10.1.62](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-el/10.1.62)**

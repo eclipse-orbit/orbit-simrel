@@ -16,6 +16,12 @@
  - [org.mvel](https://repo.maven.apache.org/maven2/org/mvel/)
     - [mvel2](https://repo.maven.apache.org/maven2/org/mvel/mvel2/) **[2.5.4.Final](https://repo.maven.apache.org/maven2/org/mvel/mvel2/2.5.4.Final)** < [2.6.0.Final](https://repo.maven.apache.org/maven2/org/mvel/mvel2/2.6.0.Final/)
 
+## Major Updates
+ - [io.github.toolfactory](https://repo.maven.apache.org/maven2/io/github/toolfactory/)
+    - [jvm-driver](https://repo.maven.apache.org/maven2/io/github/toolfactory/jvm-driver/) **[9.10.1](https://repo.maven.apache.org/maven2/io/github/toolfactory/jvm-driver/9.10.1)** < [10.1.1](https://repo.maven.apache.org/maven2/io/github/toolfactory/jvm-driver/10.1.1/)
+ - [org.burningwave](https://repo.maven.apache.org/maven2/org/burningwave/)
+    - [jvm-driver](https://repo.maven.apache.org/maven2/org/burningwave/jvm-driver/) **[8.20.1](https://repo.maven.apache.org/maven2/org/burningwave/jvm-driver/8.20.1)** < [9.0.1](https://repo.maven.apache.org/maven2/org/burningwave/jvm-driver/9.0.1/)
+
 ## Updates Applied
 [updated.target](updated.target)
 
