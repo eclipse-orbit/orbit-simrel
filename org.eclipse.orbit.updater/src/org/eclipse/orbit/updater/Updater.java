@@ -21,7 +21,7 @@ import java.util.Map;
 import java.util.regex.Pattern;
 
 public class Updater {
-	private static final String PLATFORM_VERSION = "4.42.0";
+	private static final String PLATFORM_VERSION = "4.43.0";
 
 	private static final String PLATFORM_VERSION_MATCHER = "(4\\.[3-9][0-9]\\.[0-9])";
 
@@ -29,7 +29,7 @@ public class Updater {
 
 	private static final String TYCHO_VERSION_MATCHER = "([0-9]+\\.[0-9]+\\.[0-9]+)(?:-SNAPSHOT)?";
 
-	private static final String CBI_VERSION = "1.5.7";
+	private static final String CBI_VERSION = "1.5.8";
 
 	private static final String CBI_VERSION_MATCHER = "([0-9]+\\.[0-9]+\\.[0-9]+)(?:-SNAPSHOT)?";
 
