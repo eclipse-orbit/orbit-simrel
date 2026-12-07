@@ -68,8 +68,8 @@
  - [com.github.mwiede](https://repo.maven.apache.org/maven2/com/github/mwiede/)
     - [jsch](https://repo.maven.apache.org/maven2/com/github/mwiede/jsch/) **[2.28.9](https://repo.maven.apache.org/maven2/com/github/mwiede/jsch/2.28.9)**
  - [com.github.oshi](https://repo.maven.apache.org/maven2/com/github/oshi/)
-    - [oshi-common](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-common/) **[7.8.1](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-common/7.8.1)**
-    - [oshi-core](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-core/) **[7.8.1](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-core/7.8.1)**
+    - [oshi-common](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-common/) **[7.8.2](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-common/7.8.2)**
+    - [oshi-core](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-core/) **[7.8.2](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-core/7.8.2)**
  - [com.github.weisj](https://repo.maven.apache.org/maven2/com/github/weisj/)
     - [jsvg](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg/) **[2.2.0](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg/2.2.0)**
     - [jsvg-slf4j](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg-slf4j/) **[2.2.0](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg-slf4j/2.2.0)**
@@ -376,6 +376,8 @@
     - [json](https://repo.maven.apache.org/maven2/org/json/json/) **[20260814](https://repo.maven.apache.org/maven2/org/json/json/20260814)**
  - [org.jsoup](https://repo.maven.apache.org/maven2/org/jsoup/)
     - [jsoup](https://repo.maven.apache.org/maven2/org/jsoup/jsoup/) **[1.24.1](https://repo.maven.apache.org/maven2/org/jsoup/jsoup/1.24.1)**
+ - [org.jspecify](https://repo.maven.apache.org/maven2/org/jspecify/)
+    - [jspecify](https://repo.maven.apache.org/maven2/org/jspecify/jspecify/) **[1.0.1](https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.1)**
  - [org.junit.jupiter](https://repo.maven.apache.org/maven2/org/junit/jupiter/)
     - [junit-jupiter-api](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/) **[5.14.5](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/5.14.5)**
     - [junit-jupiter-api](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/) **[6.1.3](https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/6.1.3)**

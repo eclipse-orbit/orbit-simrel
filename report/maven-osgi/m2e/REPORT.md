@@ -1,12 +1,5 @@
 # Target Platform: [m2e](https://raw.githubusercontent.com/eclipse-m2e/m2e-core/main/target-platform/target-platform.target)
 
-## Minor Updates
- - [jaxen](https://repo.maven.apache.org/maven2/jaxen/)
-    - [jaxen](https://repo.maven.apache.org/maven2/jaxen/jaxen/) **[2.0.6](https://repo.maven.apache.org/maven2/jaxen/jaxen/2.0.6)** < [2.1.0](https://repo.maven.apache.org/maven2/jaxen/jaxen/2.1.0/)
-
-## Updates Applied
-[updated.target](updated.target)
-
 ## Content
  - [ch.qos.logback](https://repo.maven.apache.org/maven2/ch/qos/logback/)
     - [logback-classic](https://repo.maven.apache.org/maven2/ch/qos/logback/logback-classic/) **[1.6.8](https://repo.maven.apache.org/maven2/ch/qos/logback/logback-classic/1.6.8)**
@@ -24,7 +17,7 @@
  - [io.takari.m2e.workspace](https://repo.maven.apache.org/maven2/io/takari/m2e/workspace/)
     - [org.eclipse.m2e.workspace.cli](https://repo.maven.apache.org/maven2/io/takari/m2e/workspace/org.eclipse.m2e.workspace.cli/) **[0.4.0](https://repo.maven.apache.org/maven2/io/takari/m2e/workspace/org.eclipse.m2e.workspace.cli/0.4.0)**
  - [jaxen](https://repo.maven.apache.org/maven2/jaxen/)
-    - [jaxen](https://repo.maven.apache.org/maven2/jaxen/jaxen/) **[2.0.6](https://repo.maven.apache.org/maven2/jaxen/jaxen/2.0.6)**
+    - [jaxen](https://repo.maven.apache.org/maven2/jaxen/jaxen/) **[2.1.0](https://repo.maven.apache.org/maven2/jaxen/jaxen/2.1.0)**
  - [org.apache.aries.spifly](https://repo.maven.apache.org/maven2/org/apache/aries/spifly/)
     - [org.apache.aries.spifly.dynamic.bundle](https://repo.maven.apache.org/maven2/org/apache/aries/spifly/org.apache.aries.spifly.dynamic.bundle/) **[1.3.8](https://repo.maven.apache.org/maven2/org/apache/aries/spifly/org.apache.aries.spifly.dynamic.bundle/1.3.8)**
  - [org.apache.commons](https://repo.maven.apache.org/maven2/org/apache/commons/)
@@ -35,9 +28,9 @@
     - [archetype-common](https://repo.maven.apache.org/maven2/org/apache/maven/archetype/archetype-common/) **[3.4.1](https://repo.maven.apache.org/maven2/org/apache/maven/archetype/archetype-common/3.4.1)**
     - [archetype-descriptor](https://repo.maven.apache.org/maven2/org/apache/maven/archetype/archetype-descriptor/) **[3.4.1](https://repo.maven.apache.org/maven2/org/apache/maven/archetype/archetype-descriptor/3.4.1)**
  - [org.codehaus.mojo.versions](https://repo.maven.apache.org/maven2/org/codehaus/mojo/versions/)
-    - [versions-api](https://repo.maven.apache.org/maven2/org/codehaus/mojo/versions/versions-api/) **[2.25.3](https://repo.maven.apache.org/maven2/org/codehaus/mojo/versions/versions-api/2.25.3)**
-    - [versions-common](https://repo.maven.apache.org/maven2/org/codehaus/mojo/versions/versions-common/) **[2.25.3](https://repo.maven.apache.org/maven2/org/codehaus/mojo/versions/versions-common/2.25.3)**
-    - [versions-model](https://repo.maven.apache.org/maven2/org/codehaus/mojo/versions/versions-model/) **[2.25.3](https://repo.maven.apache.org/maven2/org/codehaus/mojo/versions/versions-model/2.25.3)**
+    - [versions-api](https://repo.maven.apache.org/maven2/org/codehaus/mojo/versions/versions-api/) **[2.26.0](https://repo.maven.apache.org/maven2/org/codehaus/mojo/versions/versions-api/2.26.0)**
+    - [versions-common](https://repo.maven.apache.org/maven2/org/codehaus/mojo/versions/versions-common/) **[2.26.0](https://repo.maven.apache.org/maven2/org/codehaus/mojo/versions/versions-common/2.26.0)**
+    - [versions-model](https://repo.maven.apache.org/maven2/org/codehaus/mojo/versions/versions-model/) **[2.26.0](https://repo.maven.apache.org/maven2/org/codehaus/mojo/versions/versions-model/2.26.0)**
  - [org.codehaus.woodstox](https://repo.maven.apache.org/maven2/org/codehaus/woodstox/)
     - [stax2-api](https://repo.maven.apache.org/maven2/org/codehaus/woodstox/stax2-api/) **[4.3.2](https://repo.maven.apache.org/maven2/org/codehaus/woodstox/stax2-api/4.3.2)**
  - [org.eclipse.lemminx](https://repo.eclipse.org/service/rest/repository/browse/lemminx-maven2-releases/org/eclipse/lemminx/)
