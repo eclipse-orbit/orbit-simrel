@@ -3,7 +3,7 @@
 <target name="Maven" sequenceNumber="1">
   <locations>
     <location includeDependencyDepth="none" includeDependencyScopes="compile" includeSource="true" missingManifest="error" type="Maven">
-      <feature id="org.eclipse.orbit.maven.osgi.all" label="Orbit Maven OSGi All" provider-name="Eclipse Orbit" version="4.43.0.v20261207-1200">
+      <feature id="org.eclipse.orbit.maven.osgi.all" label="Orbit Maven OSGi All" provider-name="Eclipse Orbit" version="4.43.0.v20261210-1000">
         <description>This feature's dependencies are pulled directly from Maven central.</description>
         <copyright>
 Copyright (c) 2026 Eclipse contributors and others.
@@ -16,7 +16,7 @@ https://www.eclipse.org/legal/epl-2.0/
 SPDX-License-Identifier: EPL-2.0
         </copyright>
         <license url="https://www.eclipse.org/legal/epl-2.0/"/>
-        <!-- SHA1 1434ab836f1dea97719a280920f719937a2d2d75 -->
+        <!-- SHA1 e444be2a5670cdb8d440a89dbe91ee6b99fe2583 -->
       </feature>
       <dependencies>
         <dependency>
@@ -1685,55 +1685,55 @@ SPDX-License-Identifier: EPL-2.0
         <dependency>
           <groupId>org.mongodb</groupId>
           <artifactId>bson</artifactId>
-          <version>5.16.0</version>
+          <version>5.17.0</version>
           <type>jar</type>
         </dependency>
         <dependency>
           <groupId>org.mongodb</groupId>
           <artifactId>mongodb-driver-core</artifactId>
-          <version>5.16.0</version>
+          <version>5.17.0</version>
           <type>jar</type>
         </dependency>
         <dependency>
           <groupId>org.mongodb</groupId>
           <artifactId>mongodb-driver-sync</artifactId>
-          <version>5.16.0</version>
+          <version>5.17.0</version>
           <type>jar</type>
         </dependency>
         <dependency>
           <groupId>org.mortbay.jasper</groupId>
           <artifactId>mortbay-apache-el</artifactId>
-          <version>9.0.124</version>
+          <version>9.0.125</version>
           <type>jar</type>
         </dependency>
         <dependency>
           <groupId>org.mortbay.jasper</groupId>
           <artifactId>mortbay-apache-el</artifactId>
-          <version>10.1.62</version>
+          <version>10.1.63</version>
           <type>jar</type>
         </dependency>
         <dependency>
           <groupId>org.mortbay.jasper</groupId>
           <artifactId>mortbay-apache-el</artifactId>
-          <version>11.0.29</version>
+          <version>11.0.30</version>
           <type>jar</type>
         </dependency>
         <dependency>
           <groupId>org.mortbay.jasper</groupId>
           <artifactId>mortbay-apache-jsp</artifactId>
-          <version>9.0.124</version>
+          <version>9.0.125</version>
           <type>jar</type>
         </dependency>
         <dependency>
           <groupId>org.mortbay.jasper</groupId>
           <artifactId>mortbay-apache-jsp</artifactId>
-          <version>10.1.62</version>
+          <version>10.1.63</version>
           <type>jar</type>
         </dependency>
         <dependency>
           <groupId>org.mortbay.jasper</groupId>
           <artifactId>mortbay-apache-jsp</artifactId>
-          <version>11.0.29</version>
+          <version>11.0.30</version>
           <type>jar</type>
         </dependency>
         <dependency>

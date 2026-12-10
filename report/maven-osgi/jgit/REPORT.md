@@ -1,22 +1,5 @@
 # Target Platform: [jgit](https://raw.githubusercontent.com/eclipse-jgit/jgit/master/org.eclipse.jgit.packaging/org.eclipse.jgit.target/maven/dependencies.tpd)
 
-## Minor Updates
- - [org.eclipse.jetty](https://repo.maven.apache.org/maven2/org/eclipse/jetty/)
-    - [jetty-http](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-http/) **[12.1.15](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-http/12.1.15)** < [12.1.16](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-http/12.1.16/)
-    - [jetty-io](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-io/) **[12.1.15](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-io/12.1.15)** < [12.1.16](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-io/12.1.16/)
-    - [jetty-security](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-security/) **[12.1.15](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-security/12.1.15)** < [12.1.16](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-security/12.1.16/)
-    - [jetty-server](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-server/) **[12.1.15](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-server/12.1.15)** < [12.1.16](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-server/12.1.16/)
-    - [jetty-session](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-session/) **[12.1.15](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-session/12.1.15)** < [12.1.16](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-session/12.1.16/)
-    - [jetty-util](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-util/) **[12.1.15](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-util/12.1.15)** < [12.1.16](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-util/12.1.16/)
-    - [jetty-util-ajax](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-util-ajax/) **[12.1.15](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-util-ajax/12.1.15)** < [12.1.16](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-util-ajax/12.1.16/)
- - [org.eclipse.jetty.ee11](https://repo.maven.apache.org/maven2/org/eclipse/jetty/ee11/)
-    - [jetty-ee11-servlet](https://repo.maven.apache.org/maven2/org/eclipse/jetty/ee11/jetty-ee11-servlet/) **[12.1.15](https://repo.maven.apache.org/maven2/org/eclipse/jetty/ee11/jetty-ee11-servlet/12.1.15)** < [12.1.16](https://repo.maven.apache.org/maven2/org/eclipse/jetty/ee11/jetty-ee11-servlet/12.1.16/)
- - [org.mockito](https://repo.maven.apache.org/maven2/org/mockito/)
-    - [mockito-core](https://repo.maven.apache.org/maven2/org/mockito/mockito-core/) **[5.24.0](https://repo.maven.apache.org/maven2/org/mockito/mockito-core/5.24.0)** < [5.25.0](https://repo.maven.apache.org/maven2/org/mockito/mockito-core/5.25.0/)
-
-## Updates Applied
-[updated.tpd](updated.tpd)
-
 ## Content
  - [args4j](https://repo.maven.apache.org/maven2/args4j/)
     - [args4j](https://repo.maven.apache.org/maven2/args4j/args4j/) **[2.37](https://repo.maven.apache.org/maven2/args4j/args4j/2.37)**
@@ -52,19 +35,19 @@
     - [bcprov-jdk18on](https://repo.maven.apache.org/maven2/org/bouncycastle/bcprov-jdk18on/) **[1.87](https://repo.maven.apache.org/maven2/org/bouncycastle/bcprov-jdk18on/1.87)**
     - [bcutil-jdk18on](https://repo.maven.apache.org/maven2/org/bouncycastle/bcutil-jdk18on/) **[1.87](https://repo.maven.apache.org/maven2/org/bouncycastle/bcutil-jdk18on/1.87)**
  - [org.eclipse.jetty](https://repo.maven.apache.org/maven2/org/eclipse/jetty/)
-    - [jetty-http](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-http/) **[12.1.15](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-http/12.1.15)**
-    - [jetty-io](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-io/) **[12.1.15](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-io/12.1.15)**
-    - [jetty-security](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-security/) **[12.1.15](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-security/12.1.15)**
-    - [jetty-server](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-server/) **[12.1.15](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-server/12.1.15)**
-    - [jetty-session](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-session/) **[12.1.15](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-session/12.1.15)**
-    - [jetty-util](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-util/) **[12.1.15](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-util/12.1.15)**
-    - [jetty-util-ajax](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-util-ajax/) **[12.1.15](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-util-ajax/12.1.15)**
+    - [jetty-http](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-http/) **[12.1.16](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-http/12.1.16)**
+    - [jetty-io](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-io/) **[12.1.16](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-io/12.1.16)**
+    - [jetty-security](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-security/) **[12.1.16](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-security/12.1.16)**
+    - [jetty-server](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-server/) **[12.1.16](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-server/12.1.16)**
+    - [jetty-session](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-session/) **[12.1.16](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-session/12.1.16)**
+    - [jetty-util](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-util/) **[12.1.16](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-util/12.1.16)**
+    - [jetty-util-ajax](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-util-ajax/) **[12.1.16](https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-util-ajax/12.1.16)**
  - [org.eclipse.jetty.ee11](https://repo.maven.apache.org/maven2/org/eclipse/jetty/ee11/)
-    - [jetty-ee11-servlet](https://repo.maven.apache.org/maven2/org/eclipse/jetty/ee11/jetty-ee11-servlet/) **[12.1.15](https://repo.maven.apache.org/maven2/org/eclipse/jetty/ee11/jetty-ee11-servlet/12.1.15)**
+    - [jetty-ee11-servlet](https://repo.maven.apache.org/maven2/org/eclipse/jetty/ee11/jetty-ee11-servlet/) **[12.1.16](https://repo.maven.apache.org/maven2/org/eclipse/jetty/ee11/jetty-ee11-servlet/12.1.16)**
  - [org.hamcrest](https://repo.maven.apache.org/maven2/org/hamcrest/)
     - [hamcrest](https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest/) **[3.0](https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest/3.0)**
  - [org.mockito](https://repo.maven.apache.org/maven2/org/mockito/)
-    - [mockito-core](https://repo.maven.apache.org/maven2/org/mockito/mockito-core/) **[5.24.0](https://repo.maven.apache.org/maven2/org/mockito/mockito-core/5.24.0)**
+    - [mockito-core](https://repo.maven.apache.org/maven2/org/mockito/mockito-core/) **[5.25.0](https://repo.maven.apache.org/maven2/org/mockito/mockito-core/5.25.0)**
  - [org.slf4j](https://repo.maven.apache.org/maven2/org/slf4j/)
     - [jcl-over-slf4j](https://repo.maven.apache.org/maven2/org/slf4j/jcl-over-slf4j/) **[2.0.20](https://repo.maven.apache.org/maven2/org/slf4j/jcl-over-slf4j/2.0.20)**
     - [slf4j-api](https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/) **[2.0.20](https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.20)**

@@ -6,7 +6,7 @@
  - [io.github.toolfactory](https://repo.maven.apache.org/maven2/io/github/toolfactory/)
     - [jvm-driver](https://repo.maven.apache.org/maven2/io/github/toolfactory/jvm-driver/) **[9.10.1](https://repo.maven.apache.org/maven2/io/github/toolfactory/jvm-driver/9.10.1)** < [10.1.1](https://repo.maven.apache.org/maven2/io/github/toolfactory/jvm-driver/10.1.1/)
  - [org.apache.tika](https://repo.maven.apache.org/maven2/org/apache/tika/)
-    - [tika-core](https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/) **[3.4.0](https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/3.4.0)** < [4.2.0](https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/4.2.0/)
+    - [tika-core](https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/) **[3.4.0](https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/3.4.0)** < [4.3.0](https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/4.3.0/)
  - [org.burningwave](https://repo.maven.apache.org/maven2/org/burningwave/)
     - [jvm-driver](https://repo.maven.apache.org/maven2/org/burningwave/jvm-driver/) **[8.21.0](https://repo.maven.apache.org/maven2/org/burningwave/jvm-driver/8.21.0)** < [9.0.1](https://repo.maven.apache.org/maven2/org/burningwave/jvm-driver/9.0.1/)
 
@@ -409,16 +409,16 @@
     - [mockito-core](https://repo.maven.apache.org/maven2/org/mockito/mockito-core/) **[5.25.0](https://repo.maven.apache.org/maven2/org/mockito/mockito-core/5.25.0)**
     - [mockito-junit-jupiter](https://repo.maven.apache.org/maven2/org/mockito/mockito-junit-jupiter/) **[5.25.0](https://repo.maven.apache.org/maven2/org/mockito/mockito-junit-jupiter/5.25.0)**
  - [org.mongodb](https://repo.maven.apache.org/maven2/org/mongodb/)
-    - [bson](https://repo.maven.apache.org/maven2/org/mongodb/bson/) **[5.16.0](https://repo.maven.apache.org/maven2/org/mongodb/bson/5.16.0)**
-    - [mongodb-driver-core](https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-core/) **[5.16.0](https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-core/5.16.0)**
-    - [mongodb-driver-sync](https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-sync/) **[5.16.0](https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-sync/5.16.0)**
+    - [bson](https://repo.maven.apache.org/maven2/org/mongodb/bson/) **[5.17.0](https://repo.maven.apache.org/maven2/org/mongodb/bson/5.17.0)**
+    - [mongodb-driver-core](https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-core/) **[5.17.0](https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-core/5.17.0)**
+    - [mongodb-driver-sync](https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-sync/) **[5.17.0](https://repo.maven.apache.org/maven2/org/mongodb/mongodb-driver-sync/5.17.0)**
  - [org.mortbay.jasper](https://repo.maven.apache.org/maven2/org/mortbay/jasper/)
-    - [mortbay-apache-el](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-el/) **[9.0.124](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-el/9.0.124)**
-    - [mortbay-apache-el](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-el/) **[10.1.62](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-el/10.1.62)**
-    - [mortbay-apache-el](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-el/) **[11.0.29](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-el/11.0.29)**
-    - [mortbay-apache-jsp](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-jsp/) **[9.0.124](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-jsp/9.0.124)**
-    - [mortbay-apache-jsp](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-jsp/) **[10.1.62](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-jsp/10.1.62)**
-    - [mortbay-apache-jsp](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-jsp/) **[11.0.29](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-jsp/11.0.29)**
+    - [mortbay-apache-el](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-el/) **[9.0.125](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-el/9.0.125)**
+    - [mortbay-apache-el](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-el/) **[10.1.63](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-el/10.1.63)**
+    - [mortbay-apache-el](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-el/) **[11.0.30](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-el/11.0.30)**
+    - [mortbay-apache-jsp](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-jsp/) **[9.0.125](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-jsp/9.0.125)**
+    - [mortbay-apache-jsp](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-jsp/) **[10.1.63](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-jsp/10.1.63)**
+    - [mortbay-apache-jsp](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-jsp/) **[11.0.30](https://repo.maven.apache.org/maven2/org/mortbay/jasper/mortbay-apache-jsp/11.0.30)**
  - [org.mvel](https://repo.maven.apache.org/maven2/org/mvel/)
     - [mvel2](https://repo.maven.apache.org/maven2/org/mvel/mvel2/) **[2.6.0.Final](https://repo.maven.apache.org/maven2/org/mvel/mvel2/2.6.0.Final)**
  - [org.objenesis](https://repo.maven.apache.org/maven2/org/objenesis/)
