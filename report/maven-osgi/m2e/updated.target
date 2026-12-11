@@ -141,7 +141,7 @@
 				<dependency>
 					<groupId>org.eclipse.lemminx</groupId>
 					<artifactId>org.eclipse.lemminx</artifactId>
-					<version>0.40.0</version>
+					<version>0.40.1</version>
 					<type>jar</type>
 					<classifier>uber</classifier>
 				</dependency>

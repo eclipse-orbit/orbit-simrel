@@ -3,7 +3,7 @@
 <target name="Maven" sequenceNumber="1">
   <locations>
     <location includeDependencyDepth="none" includeDependencyScopes="compile" includeSource="true" missingManifest="error" type="Maven">
-      <feature id="org.eclipse.orbit.maven.osgi.all" label="Orbit Maven OSGi All" provider-name="Eclipse Orbit" version="4.43.0.v20261210-1000">
+      <feature id="org.eclipse.orbit.maven.osgi.all" label="Orbit Maven OSGi All" provider-name="Eclipse Orbit" version="4.43.0.v20261211-1000">
         <description>This feature's dependencies are pulled directly from Maven central.</description>
         <copyright>
 Copyright (c) 2026 Eclipse contributors and others.
@@ -16,7 +16,7 @@ https://www.eclipse.org/legal/epl-2.0/
 SPDX-License-Identifier: EPL-2.0
         </copyright>
         <license url="https://www.eclipse.org/legal/epl-2.0/"/>
-        <!-- SHA1 e444be2a5670cdb8d440a89dbe91ee6b99fe2583 -->
+        <!-- SHA1 1d9712f4d07b59c3bbe121758ee80aed109bdb46 -->
       </feature>
       <dependencies>
         <dependency>
@@ -383,13 +383,13 @@ SPDX-License-Identifier: EPL-2.0
         <dependency>
           <groupId>com.sun.xml.bind</groupId>
           <artifactId>jaxb-core</artifactId>
-          <version>4.0.9</version>
+          <version>4.0.10</version>
           <type>jar</type>
         </dependency>
         <dependency>
           <groupId>com.sun.xml.bind</groupId>
           <artifactId>jaxb-impl</artifactId>
-          <version>4.0.9</version>
+          <version>4.0.10</version>
           <type>jar</type>
         </dependency>
         <dependency>
@@ -401,7 +401,7 @@ SPDX-License-Identifier: EPL-2.0
         <dependency>
           <groupId>com.sun.xml.bind</groupId>
           <artifactId>jaxb-osgi</artifactId>
-          <version>4.0.9</version>
+          <version>4.0.10</version>
           <type>jar</type>
         </dependency>
         <dependency>
@@ -1427,7 +1427,7 @@ SPDX-License-Identifier: EPL-2.0
         <dependency>
           <groupId>org.glassfish.jaxb</groupId>
           <artifactId>jaxb-runtime</artifactId>
-          <version>4.0.9</version>
+          <version>4.0.10</version>
           <type>jar</type>
         </dependency>
         <dependency>
@@ -2156,7 +2156,7 @@ SPDX-License-Identifier: EPL-2.0
 <!-- ______________________________________________________ LemMinX __________________________________________________________________________________________________-->
 
     <location includeDependencyDepth="none" includeDependencyScopes="compile" includeSource="true" missingManifest="error" type="Maven">
-      <feature id="org.eclipse.orbit.maven.lemminx" label="Orbit Maven LemMinX" provider-name="Eclipse Orbit" version="4.43.0">
+      <feature id="org.eclipse.orbit.maven.lemminx" label="Orbit Maven LemMinX" provider-name="Eclipse Orbit" version="4.43.0.v20261211-1000">
         <description>This feature's dependencies are pulled directly from https://repo.eclipse.org/content/repositories/lemminx-releases.</description>
         <copyright>
 Copyright (c) 2026 Eclipse contributors and others.
@@ -2169,13 +2169,13 @@ https://www.eclipse.org/legal/epl-2.0/
 SPDX-License-Identifier: EPL-2.0
         </copyright>
         <license url="https://www.eclipse.org/legal/epl-2.0/"/>
-        <!-- SHA1 dc60e968a13e48b7c3c4b5508f436930a3c6d563 -->
+        <!-- SHA1 3efb9d82b4b08faf9ea62702dd66cf94b6d2ad86 -->
       </feature>
       <dependencies>
         <dependency>
           <groupId>org.eclipse.lemminx</groupId>
           <artifactId>org.eclipse.lemminx</artifactId>
-          <version>0.40.0</version>
+          <version>0.40.1</version>
           <type>jar</type>
           <classifier>uber</classifier>
         </dependency>
