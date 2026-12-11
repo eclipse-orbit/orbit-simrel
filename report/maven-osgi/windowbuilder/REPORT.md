@@ -4,6 +4,8 @@
  - [com.miglayout](https://repo.maven.apache.org/maven2/com/miglayout/)
     - [miglayout-core](https://repo.maven.apache.org/maven2/com/miglayout/miglayout-core/) **[11.4.3](https://repo.maven.apache.org/maven2/com/miglayout/miglayout-core/11.4.3)** < [11.5.2](https://repo.maven.apache.org/maven2/com/miglayout/miglayout-core/11.5.2/)
     - [miglayout-swing](https://repo.maven.apache.org/maven2/com/miglayout/miglayout-swing/) **[11.4.3](https://repo.maven.apache.org/maven2/com/miglayout/miglayout-swing/11.4.3)** < [11.5.2](https://repo.maven.apache.org/maven2/com/miglayout/miglayout-swing/11.5.2/)
+ - [com.sun.xml.bind](https://repo.maven.apache.org/maven2/com/sun/xml/bind/)
+    - [jaxb-osgi](https://repo.maven.apache.org/maven2/com/sun/xml/bind/jaxb-osgi/) **[4.0.9](https://repo.maven.apache.org/maven2/com/sun/xml/bind/jaxb-osgi/4.0.9)** < [4.0.10](https://repo.maven.apache.org/maven2/com/sun/xml/bind/jaxb-osgi/4.0.10/)
  - [io.github.toolfactory](https://repo.maven.apache.org/maven2/io/github/toolfactory/)
     - [narcissus](https://repo.maven.apache.org/maven2/io/github/toolfactory/narcissus/) **[1.0.13](https://repo.maven.apache.org/maven2/io/github/toolfactory/narcissus/1.0.13)** < [1.0.14](https://repo.maven.apache.org/maven2/io/github/toolfactory/narcissus/1.0.14/)
  - [jakarta.xml.bind](https://repo.maven.apache.org/maven2/jakarta/xml/bind/)
