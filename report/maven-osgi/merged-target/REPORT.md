@@ -5,8 +5,6 @@
     - [openpdf](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/) **[3.0.7](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/3.0.7)** < [4.0.0](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/4.0.0/)
  - [io.github.toolfactory](https://repo.maven.apache.org/maven2/io/github/toolfactory/)
     - [jvm-driver](https://repo.maven.apache.org/maven2/io/github/toolfactory/jvm-driver/) **[9.10.1](https://repo.maven.apache.org/maven2/io/github/toolfactory/jvm-driver/9.10.1)** < [10.1.1](https://repo.maven.apache.org/maven2/io/github/toolfactory/jvm-driver/10.1.1/)
- - [org.apache.tika](https://repo.maven.apache.org/maven2/org/apache/tika/)
-    - [tika-core](https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/) **[3.4.0](https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/3.4.0)** < [4.3.0](https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/4.3.0/)
  - [org.burningwave](https://repo.maven.apache.org/maven2/org/burningwave/)
     - [jvm-driver](https://repo.maven.apache.org/maven2/org/burningwave/jvm-driver/) **[8.21.0](https://repo.maven.apache.org/maven2/org/burningwave/jvm-driver/8.21.0)** < [9.0.1](https://repo.maven.apache.org/maven2/org/burningwave/jvm-driver/9.0.1/)
 
@@ -284,6 +282,7 @@
     - [sshd-sftp](https://repo.maven.apache.org/maven2/org/apache/sshd/sshd-sftp/) **[2.20.1](https://repo.maven.apache.org/maven2/org/apache/sshd/sshd-sftp/2.20.1)**
  - [org.apache.tika](https://repo.maven.apache.org/maven2/org/apache/tika/)
     - [tika-core](https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/) **[3.4.0](https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/3.4.0)**
+    - [tika-core](https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/) **[4.3.0](https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/4.3.0)**
  - [org.apache.velocity](https://repo.maven.apache.org/maven2/org/apache/velocity/)
     - [velocity-engine-core](https://repo.maven.apache.org/maven2/org/apache/velocity/velocity-engine-core/) **[2.5](https://repo.maven.apache.org/maven2/org/apache/velocity/velocity-engine-core/2.5)**
  - [org.apiguardian](https://repo.maven.apache.org/maven2/org/apiguardian/)
