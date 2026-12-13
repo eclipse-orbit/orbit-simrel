@@ -3,7 +3,7 @@
 <target name="Maven" sequenceNumber="1">
   <locations>
     <location includeDependencyDepth="none" includeDependencyScopes="compile" includeSource="true" missingManifest="error" type="Maven">
-      <feature id="org.eclipse.orbit.maven.osgi.all" label="Orbit Maven OSGi All" provider-name="Eclipse Orbit" version="4.43.0.v20261213-1000">
+      <feature id="org.eclipse.orbit.maven.osgi.all" label="Orbit Maven OSGi All" provider-name="Eclipse Orbit" version="4.43.0.v20261213-1200">
         <description>This feature's dependencies are pulled directly from Maven central.</description>
         <copyright>
 Copyright (c) 2026 Eclipse contributors and others.
@@ -16,7 +16,7 @@ https://www.eclipse.org/legal/epl-2.0/
 SPDX-License-Identifier: EPL-2.0
         </copyright>
         <license url="https://www.eclipse.org/legal/epl-2.0/"/>
-        <!-- SHA1 bc0a76431a8ad729f14bd0661e0d5b1531bcd4ae -->
+        <!-- SHA1 50212913e4482e6f50439fd2afe35d431e5d7922 -->
       </feature>
       <dependencies>
         <dependency>
@@ -251,7 +251,7 @@ SPDX-License-Identifier: EPL-2.0
         <dependency>
           <groupId>com.github.librepdf</groupId>
           <artifactId>openpdf</artifactId>
-          <version>3.0.7</version>
+          <version>3.0.8</version>
           <type>jar</type>
         </dependency>
         <dependency>
@@ -2105,7 +2105,7 @@ SPDX-License-Identifier: EPL-2.0
         <dependency>
           <groupId>org.tukaani</groupId>
           <artifactId>xz</artifactId>
-          <version>1.12</version>
+          <version>1.13</version>
           <type>jar</type>
         </dependency>
         <dependency>

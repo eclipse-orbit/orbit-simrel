@@ -2,7 +2,7 @@
 
 ## Major Updates
  - [com.github.librepdf](https://repo.maven.apache.org/maven2/com/github/librepdf/)
-    - [openpdf](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/) **[3.0.7](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/3.0.7)** < [4.0.0](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/4.0.0/)
+    - [openpdf](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/) **[3.0.8](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/3.0.8)** < [4.0.1](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/4.0.1/)
 
 ## Content
  - [args4j](https://repo.maven.apache.org/maven2/args4j/)
@@ -58,7 +58,7 @@
     - [jnr-posix](https://repo.maven.apache.org/maven2/com/github/jnr/jnr-posix/) **[3.2.9](https://repo.maven.apache.org/maven2/com/github/jnr/jnr-posix/3.2.9)**
     - [jnr-unixsocket](https://repo.maven.apache.org/maven2/com/github/jnr/jnr-unixsocket/) **[0.39.10](https://repo.maven.apache.org/maven2/com/github/jnr/jnr-unixsocket/0.39.10)**
  - [com.github.librepdf](https://repo.maven.apache.org/maven2/com/github/librepdf/)
-    - [openpdf](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/) **[3.0.7](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/3.0.7)**
+    - [openpdf](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/) **[3.0.8](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/3.0.8)**
  - [com.github.mwiede](https://repo.maven.apache.org/maven2/com/github/mwiede/)
     - [jsch](https://repo.maven.apache.org/maven2/com/github/mwiede/jsch/) **[2.28.9](https://repo.maven.apache.org/maven2/com/github/mwiede/jsch/2.28.9)**
  - [com.github.oshi](https://repo.maven.apache.org/maven2/com/github/oshi/)
@@ -481,7 +481,7 @@
     - [snakeyaml-engine](https://repo.maven.apache.org/maven2/org/snakeyaml/snakeyaml-engine/) **[2.10](https://repo.maven.apache.org/maven2/org/snakeyaml/snakeyaml-engine/2.10)**
     - [snakeyaml-engine](https://repo.maven.apache.org/maven2/org/snakeyaml/snakeyaml-engine/) **[3.2](https://repo.maven.apache.org/maven2/org/snakeyaml/snakeyaml-engine/3.2)**
  - [org.tukaani](https://repo.maven.apache.org/maven2/org/tukaani/)
-    - [xz](https://repo.maven.apache.org/maven2/org/tukaani/xz/) **[1.12](https://repo.maven.apache.org/maven2/org/tukaani/xz/1.12)**
+    - [xz](https://repo.maven.apache.org/maven2/org/tukaani/xz/) **[1.13](https://repo.maven.apache.org/maven2/org/tukaani/xz/1.13)**
  - [org.yaml](https://repo.maven.apache.org/maven2/org/yaml/)
     - [snakeyaml](https://repo.maven.apache.org/maven2/org/yaml/snakeyaml/) **[2.7](https://repo.maven.apache.org/maven2/org/yaml/snakeyaml/2.7)**
  - [tools.jackson.core](https://repo.maven.apache.org/maven2/tools/jackson/core/)
