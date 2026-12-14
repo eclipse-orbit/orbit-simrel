@@ -151,13 +151,13 @@
         <dependency>
           <groupId>com.github.oshi</groupId>
           <artifactId>oshi-common</artifactId>
-          <version>7.8.2</version>
+          <version>7.9.0</version>
           <type>jar</type>
         </dependency>
         <dependency>
           <groupId>com.github.oshi</groupId>
           <artifactId>oshi-core</artifactId>
-          <version>7.8.2</version>
+          <version>7.9.0</version>
           <type>jar</type>
         </dependency>
         <dependency>
@@ -1117,7 +1117,7 @@
         <dependency>
           <groupId>org.json</groupId>
           <artifactId>json</artifactId>
-          <version>20260814</version>
+          <version>20261213</version>
           <type>jar</type>
         </dependency>
         <dependency>
@@ -1351,19 +1351,19 @@
         <dependency>
           <groupId>tools.jackson.core</groupId>
           <artifactId>jackson-core</artifactId>
-          <version>3.3.0</version>
+          <version>3.3.1</version>
           <type>jar</type>
         </dependency>
         <dependency>
           <groupId>tools.jackson.core</groupId>
           <artifactId>jackson-databind</artifactId>
-          <version>3.3.0</version>
+          <version>3.3.1</version>
           <type>jar</type>
         </dependency>
         <dependency>
           <groupId>tools.jackson.dataformat</groupId>
           <artifactId>jackson-dataformat-yaml</artifactId>
-          <version>3.3.0</version>
+          <version>3.3.1</version>
           <type>jar</type>
         </dependency>
       </dependencies>

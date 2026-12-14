@@ -56,9 +56,9 @@
     - [lucene-queryparser](https://repo.maven.apache.org/maven2/org/apache/lucene/lucene-queryparser/) **[10.6.1](https://repo.maven.apache.org/maven2/org/apache/lucene/lucene-queryparser/10.6.1)**
     - [lucene-sandbox](https://repo.maven.apache.org/maven2/org/apache/lucene/lucene-sandbox/) **[10.6.1](https://repo.maven.apache.org/maven2/org/apache/lucene/lucene-sandbox/10.6.1)**
  - [org.apache.poi](https://repo.maven.apache.org/maven2/org/apache/poi/)
-    - [poi](https://repo.maven.apache.org/maven2/org/apache/poi/poi/) **[6.0.0](https://repo.maven.apache.org/maven2/org/apache/poi/poi/6.0.0)**
-    - [poi-ooxml](https://repo.maven.apache.org/maven2/org/apache/poi/poi-ooxml/) **[6.0.0](https://repo.maven.apache.org/maven2/org/apache/poi/poi-ooxml/6.0.0)**
-    - [poi-ooxml-lite](https://repo.maven.apache.org/maven2/org/apache/poi/poi-ooxml-lite/) **[6.0.0](https://repo.maven.apache.org/maven2/org/apache/poi/poi-ooxml-lite/6.0.0)**
+    - [poi](https://repo.maven.apache.org/maven2/org/apache/poi/poi/) **[6.0.1](https://repo.maven.apache.org/maven2/org/apache/poi/poi/6.0.1)**
+    - [poi-ooxml](https://repo.maven.apache.org/maven2/org/apache/poi/poi-ooxml/) **[6.0.1](https://repo.maven.apache.org/maven2/org/apache/poi/poi-ooxml/6.0.1)**
+    - [poi-ooxml-lite](https://repo.maven.apache.org/maven2/org/apache/poi/poi-ooxml-lite/) **[6.0.1](https://repo.maven.apache.org/maven2/org/apache/poi/poi-ooxml-lite/6.0.1)**
  - [org.apache.ws.commons.util](https://repo.maven.apache.org/maven2/org/apache/ws/commons/util/)
     - [ws-commons-util](https://repo.maven.apache.org/maven2/org/apache/ws/commons/util/ws-commons-util/) **[1.0.2](https://repo.maven.apache.org/maven2/org/apache/ws/commons/util/ws-commons-util/1.0.2)**
  - [org.apache.xmlbeans](https://repo.maven.apache.org/maven2/org/apache/xmlbeans/)

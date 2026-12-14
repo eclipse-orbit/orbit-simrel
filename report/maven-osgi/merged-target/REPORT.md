@@ -62,8 +62,8 @@
  - [com.github.mwiede](https://repo.maven.apache.org/maven2/com/github/mwiede/)
     - [jsch](https://repo.maven.apache.org/maven2/com/github/mwiede/jsch/) **[2.28.9](https://repo.maven.apache.org/maven2/com/github/mwiede/jsch/2.28.9)**
  - [com.github.oshi](https://repo.maven.apache.org/maven2/com/github/oshi/)
-    - [oshi-common](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-common/) **[7.8.2](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-common/7.8.2)**
-    - [oshi-core](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-core/) **[7.8.2](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-core/7.8.2)**
+    - [oshi-common](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-common/) **[7.9.0](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-common/7.9.0)**
+    - [oshi-core](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-core/) **[7.9.0](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-core/7.9.0)**
  - [com.github.weisj](https://repo.maven.apache.org/maven2/com/github/weisj/)
     - [jsvg](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg/) **[2.2.0](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg/2.2.0)**
     - [jsvg-slf4j](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg-slf4j/) **[2.2.0](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg-slf4j/2.2.0)**
@@ -362,7 +362,7 @@
  - [org.javassist](https://repo.maven.apache.org/maven2/org/javassist/)
     - [javassist](https://repo.maven.apache.org/maven2/org/javassist/javassist/) **[3.33.0-GA](https://repo.maven.apache.org/maven2/org/javassist/javassist/3.33.0-GA)**
  - [org.json](https://repo.maven.apache.org/maven2/org/json/)
-    - [json](https://repo.maven.apache.org/maven2/org/json/json/) **[20260814](https://repo.maven.apache.org/maven2/org/json/json/20260814)**
+    - [json](https://repo.maven.apache.org/maven2/org/json/json/) **[20261213](https://repo.maven.apache.org/maven2/org/json/json/20261213)**
  - [org.jsoup](https://repo.maven.apache.org/maven2/org/jsoup/)
     - [jsoup](https://repo.maven.apache.org/maven2/org/jsoup/jsoup/) **[1.24.1](https://repo.maven.apache.org/maven2/org/jsoup/jsoup/1.24.1)**
  - [org.jspecify](https://repo.maven.apache.org/maven2/org/jspecify/)
@@ -485,7 +485,7 @@
  - [org.yaml](https://repo.maven.apache.org/maven2/org/yaml/)
     - [snakeyaml](https://repo.maven.apache.org/maven2/org/yaml/snakeyaml/) **[2.7](https://repo.maven.apache.org/maven2/org/yaml/snakeyaml/2.7)**
  - [tools.jackson.core](https://repo.maven.apache.org/maven2/tools/jackson/core/)
-    - [jackson-core](https://repo.maven.apache.org/maven2/tools/jackson/core/jackson-core/) **[3.3.0](https://repo.maven.apache.org/maven2/tools/jackson/core/jackson-core/3.3.0)**
-    - [jackson-databind](https://repo.maven.apache.org/maven2/tools/jackson/core/jackson-databind/) **[3.3.0](https://repo.maven.apache.org/maven2/tools/jackson/core/jackson-databind/3.3.0)**
+    - [jackson-core](https://repo.maven.apache.org/maven2/tools/jackson/core/jackson-core/) **[3.3.1](https://repo.maven.apache.org/maven2/tools/jackson/core/jackson-core/3.3.1)**
+    - [jackson-databind](https://repo.maven.apache.org/maven2/tools/jackson/core/jackson-databind/) **[3.3.1](https://repo.maven.apache.org/maven2/tools/jackson/core/jackson-databind/3.3.1)**
  - [tools.jackson.dataformat](https://repo.maven.apache.org/maven2/tools/jackson/dataformat/)
-    - [jackson-dataformat-yaml](https://repo.maven.apache.org/maven2/tools/jackson/dataformat/jackson-dataformat-yaml/) **[3.3.0](https://repo.maven.apache.org/maven2/tools/jackson/dataformat/jackson-dataformat-yaml/3.3.0)**
+    - [jackson-dataformat-yaml](https://repo.maven.apache.org/maven2/tools/jackson/dataformat/jackson-dataformat-yaml/) **[3.3.1](https://repo.maven.apache.org/maven2/tools/jackson/dataformat/jackson-dataformat-yaml/3.3.1)**

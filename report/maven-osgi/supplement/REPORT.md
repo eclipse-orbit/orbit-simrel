@@ -42,8 +42,8 @@
  - [com.github.mwiede](https://repo.maven.apache.org/maven2/com/github/mwiede/)
     - [jsch](https://repo.maven.apache.org/maven2/com/github/mwiede/jsch/) **[2.28.9](https://repo.maven.apache.org/maven2/com/github/mwiede/jsch/2.28.9)**
  - [com.github.oshi](https://repo.maven.apache.org/maven2/com/github/oshi/)
-    - [oshi-common](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-common/) **[7.8.2](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-common/7.8.2)**
-    - [oshi-core](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-core/) **[7.8.2](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-core/7.8.2)**
+    - [oshi-common](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-common/) **[7.9.0](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-common/7.9.0)**
+    - [oshi-core](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-core/) **[7.9.0](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-core/7.9.0)**
  - [com.github.weisj](https://repo.maven.apache.org/maven2/com/github/weisj/)
     - [jsvg-slf4j](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg-slf4j/) **[2.2.0](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg-slf4j/2.2.0)**
     - [jsvg-systemlogger](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg-systemlogger/) **[2.2.0](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg-systemlogger/2.2.0)**
@@ -274,7 +274,7 @@
     - [org.jacoco.core](https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.core/) **[0.8.16](https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.core/0.8.16)**
     - [org.jacoco.report](https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.report/) **[0.8.16](https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.report/0.8.16)**
  - [org.json](https://repo.maven.apache.org/maven2/org/json/)
-    - [json](https://repo.maven.apache.org/maven2/org/json/json/) **[20260814](https://repo.maven.apache.org/maven2/org/json/json/20260814)**
+    - [json](https://repo.maven.apache.org/maven2/org/json/json/) **[20261213](https://repo.maven.apache.org/maven2/org/json/json/20261213)**
  - [org.jspecify](https://repo.maven.apache.org/maven2/org/jspecify/)
     - [jspecify](https://repo.maven.apache.org/maven2/org/jspecify/jspecify/) **[1.0.1](https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.1)**
  - [org.mandas](https://repo.maven.apache.org/maven2/org/mandas/)
@@ -322,7 +322,7 @@
     - [snakeyaml-engine](https://repo.maven.apache.org/maven2/org/snakeyaml/snakeyaml-engine/) **[2.10](https://repo.maven.apache.org/maven2/org/snakeyaml/snakeyaml-engine/2.10)**
     - [snakeyaml-engine](https://repo.maven.apache.org/maven2/org/snakeyaml/snakeyaml-engine/) **[3.2](https://repo.maven.apache.org/maven2/org/snakeyaml/snakeyaml-engine/3.2)**
  - [tools.jackson.core](https://repo.maven.apache.org/maven2/tools/jackson/core/)
-    - [jackson-core](https://repo.maven.apache.org/maven2/tools/jackson/core/jackson-core/) **[3.3.0](https://repo.maven.apache.org/maven2/tools/jackson/core/jackson-core/3.3.0)**
-    - [jackson-databind](https://repo.maven.apache.org/maven2/tools/jackson/core/jackson-databind/) **[3.3.0](https://repo.maven.apache.org/maven2/tools/jackson/core/jackson-databind/3.3.0)**
+    - [jackson-core](https://repo.maven.apache.org/maven2/tools/jackson/core/jackson-core/) **[3.3.1](https://repo.maven.apache.org/maven2/tools/jackson/core/jackson-core/3.3.1)**
+    - [jackson-databind](https://repo.maven.apache.org/maven2/tools/jackson/core/jackson-databind/) **[3.3.1](https://repo.maven.apache.org/maven2/tools/jackson/core/jackson-databind/3.3.1)**
  - [tools.jackson.dataformat](https://repo.maven.apache.org/maven2/tools/jackson/dataformat/)
-    - [jackson-dataformat-yaml](https://repo.maven.apache.org/maven2/tools/jackson/dataformat/jackson-dataformat-yaml/) **[3.3.0](https://repo.maven.apache.org/maven2/tools/jackson/dataformat/jackson-dataformat-yaml/3.3.0)**
+    - [jackson-dataformat-yaml](https://repo.maven.apache.org/maven2/tools/jackson/dataformat/jackson-dataformat-yaml/) **[3.3.1](https://repo.maven.apache.org/maven2/tools/jackson/dataformat/jackson-dataformat-yaml/3.3.1)**
