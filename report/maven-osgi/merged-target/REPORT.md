@@ -1,9 +1,5 @@
 # Target Platform: [merged-target](https://github.com/eclipse-orbit/orbit-simrel/blob/main/maven-osgi/tp/Maven.target)
 
-## Major Updates
- - [com.github.librepdf](https://repo.maven.apache.org/maven2/com/github/librepdf/)
-    - [openpdf](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/) **[3.0.8](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/3.0.8)** < [4.0.1](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/4.0.1/)
-
 ## Content
  - [args4j](https://repo.maven.apache.org/maven2/args4j/)
     - [args4j](https://repo.maven.apache.org/maven2/args4j/args4j/) **[2.37](https://repo.maven.apache.org/maven2/args4j/args4j/2.37)**
@@ -59,6 +55,7 @@
     - [jnr-unixsocket](https://repo.maven.apache.org/maven2/com/github/jnr/jnr-unixsocket/) **[0.39.10](https://repo.maven.apache.org/maven2/com/github/jnr/jnr-unixsocket/0.39.10)**
  - [com.github.librepdf](https://repo.maven.apache.org/maven2/com/github/librepdf/)
     - [openpdf](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/) **[3.0.8](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/3.0.8)**
+    - [openpdf](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/) **[4.0.0](https://repo.maven.apache.org/maven2/com/github/librepdf/openpdf/4.0.0)**
  - [com.github.mwiede](https://repo.maven.apache.org/maven2/com/github/mwiede/)
     - [jsch](https://repo.maven.apache.org/maven2/com/github/mwiede/jsch/) **[2.28.9](https://repo.maven.apache.org/maven2/com/github/mwiede/jsch/2.28.9)**
  - [com.github.oshi](https://repo.maven.apache.org/maven2/com/github/oshi/)

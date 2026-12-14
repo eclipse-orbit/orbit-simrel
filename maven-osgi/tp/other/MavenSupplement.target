@@ -143,6 +143,12 @@
           <type>jar</type>
         </dependency>
         <dependency>
+          <groupId>com.github.librepdf</groupId>
+          <artifactId>openpdf</artifactId>
+          <version>4.0.0</version>
+          <type>jar</type>
+        </dependency>
+        <dependency>
           <groupId>com.github.mwiede</groupId>
           <artifactId>jsch</artifactId>
           <version>2.28.9</version>

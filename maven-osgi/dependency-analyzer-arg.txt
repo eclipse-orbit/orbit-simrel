@@ -78,6 +78,7 @@ com.miglayout:miglayout-.*:11\.5\.0 // Bad EE dependency https://github.com/mika
 org.ow2.asm:asm.*:999.12(.1)? // Ignore until jacoco updates
 org.burningwave:jvm-driver:8\.2[234]\.0 // Has new dependencies, wait for WindowBuilder
 org.burningwave:core:12.68.(0|1|2)? // Has new dependencies
+com.github.librepdf:openpdf:4.0.1 // Bad missing package import
 
 -keep
 commons-logging:commons-logging:1.2
