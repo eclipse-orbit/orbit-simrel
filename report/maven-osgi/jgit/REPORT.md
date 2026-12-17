@@ -1,5 +1,13 @@
 # Target Platform: [jgit](https://raw.githubusercontent.com/eclipse-jgit/jgit/master/org.eclipse.jgit.packaging/org.eclipse.jgit.target/maven/dependencies.tpd)
 
+## Minor Updates
+ - [org.apache.sshd](https://repo.maven.apache.org/maven2/org/apache/sshd/)
+    - [sshd-osgi](https://repo.maven.apache.org/maven2/org/apache/sshd/sshd-osgi/) **[2.20.1](https://repo.maven.apache.org/maven2/org/apache/sshd/sshd-osgi/2.20.1)** < [2.21.0](https://repo.maven.apache.org/maven2/org/apache/sshd/sshd-osgi/2.21.0/)
+    - [sshd-sftp](https://repo.maven.apache.org/maven2/org/apache/sshd/sshd-sftp/) **[2.20.1](https://repo.maven.apache.org/maven2/org/apache/sshd/sshd-sftp/2.20.1)** < [2.21.0](https://repo.maven.apache.org/maven2/org/apache/sshd/sshd-sftp/2.21.0/)
+
+## Updates Applied
+[updated.tpd](updated.tpd)
+
 ## Content
  - [args4j](https://repo.maven.apache.org/maven2/args4j/)
     - [args4j](https://repo.maven.apache.org/maven2/args4j/args4j/) **[2.37](https://repo.maven.apache.org/maven2/args4j/args4j/2.37)**

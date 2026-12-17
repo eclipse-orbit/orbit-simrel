@@ -1,6 +1,9 @@
 # Target Platform: [egit](https://raw.githubusercontent.com/eclipse-egit/egit/master/org.eclipse.egit.target/maven/dependencies.tpd)
 
 ## Minor Updates
+ - [org.apache.sshd](https://repo.maven.apache.org/maven2/org/apache/sshd/)
+    - [sshd-osgi](https://repo.maven.apache.org/maven2/org/apache/sshd/sshd-osgi/) **[2.20.1](https://repo.maven.apache.org/maven2/org/apache/sshd/sshd-osgi/2.20.1)** < [2.21.0](https://repo.maven.apache.org/maven2/org/apache/sshd/sshd-osgi/2.21.0/)
+    - [sshd-sftp](https://repo.maven.apache.org/maven2/org/apache/sshd/sshd-sftp/) **[2.20.1](https://repo.maven.apache.org/maven2/org/apache/sshd/sshd-sftp/2.20.1)** < [2.21.0](https://repo.maven.apache.org/maven2/org/apache/sshd/sshd-sftp/2.21.0/)
  - [org.tukaani](https://repo.maven.apache.org/maven2/org/tukaani/)
     - [xz](https://repo.maven.apache.org/maven2/org/tukaani/xz/) **[1.12](https://repo.maven.apache.org/maven2/org/tukaani/xz/1.12)** < [1.13](https://repo.maven.apache.org/maven2/org/tukaani/xz/1.13/)
 

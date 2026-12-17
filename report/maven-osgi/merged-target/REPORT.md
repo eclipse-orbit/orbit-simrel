@@ -268,8 +268,8 @@
     - [preflight](https://repo.maven.apache.org/maven2/org/apache/pdfbox/preflight/) **[3.0.8](https://repo.maven.apache.org/maven2/org/apache/pdfbox/preflight/3.0.8)**
     - [xmpbox](https://repo.maven.apache.org/maven2/org/apache/pdfbox/xmpbox/) **[3.0.8](https://repo.maven.apache.org/maven2/org/apache/pdfbox/xmpbox/3.0.8)**
  - [org.apache.sshd](https://repo.maven.apache.org/maven2/org/apache/sshd/)
-    - [sshd-osgi](https://repo.maven.apache.org/maven2/org/apache/sshd/sshd-osgi/) **[2.20.1](https://repo.maven.apache.org/maven2/org/apache/sshd/sshd-osgi/2.20.1)**
-    - [sshd-sftp](https://repo.maven.apache.org/maven2/org/apache/sshd/sshd-sftp/) **[2.20.1](https://repo.maven.apache.org/maven2/org/apache/sshd/sshd-sftp/2.20.1)**
+    - [sshd-osgi](https://repo.maven.apache.org/maven2/org/apache/sshd/sshd-osgi/) **[2.21.0](https://repo.maven.apache.org/maven2/org/apache/sshd/sshd-osgi/2.21.0)**
+    - [sshd-sftp](https://repo.maven.apache.org/maven2/org/apache/sshd/sshd-sftp/) **[2.21.0](https://repo.maven.apache.org/maven2/org/apache/sshd/sshd-sftp/2.21.0)**
  - [org.apache.tika](https://repo.maven.apache.org/maven2/org/apache/tika/)
     - [tika-core](https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/) **[3.4.0](https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/3.4.0)**
     - [tika-core](https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/) **[4.3.0](https://repo.maven.apache.org/maven2/org/apache/tika/tika-core/4.3.0)**
