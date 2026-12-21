@@ -83,7 +83,7 @@
  - [com.googlecode.json-simple](https://repo.maven.apache.org/maven2/com/googlecode/json-simple/)
     - [json-simple](https://repo.maven.apache.org/maven2/com/googlecode/json-simple/json-simple/) **[1.1.1](https://repo.maven.apache.org/maven2/com/googlecode/json-simple/json-simple/1.1.1)**
  - [com.h2database](https://repo.maven.apache.org/maven2/com/h2database/)
-    - [h2](https://repo.maven.apache.org/maven2/com/h2database/h2/) **[2.5.252](https://repo.maven.apache.org/maven2/com/h2database/h2/2.5.252)**
+    - [h2](https://repo.maven.apache.org/maven2/com/h2database/h2/) **[2.6.260](https://repo.maven.apache.org/maven2/com/h2database/h2/2.6.260)**
  - [com.ibm.icu](https://repo.maven.apache.org/maven2/com/ibm/icu/)
     - [icu4j](https://repo.maven.apache.org/maven2/com/ibm/icu/icu4j/) **[79.1](https://repo.maven.apache.org/maven2/com/ibm/icu/icu4j/79.1)**
  - [com.miglayout](https://repo.maven.apache.org/maven2/com/miglayout/)
