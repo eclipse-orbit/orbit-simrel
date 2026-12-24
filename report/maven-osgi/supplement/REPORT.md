@@ -91,16 +91,16 @@
  - [dnsjava](https://repo.maven.apache.org/maven2/dnsjava/)
     - [dnsjava](https://repo.maven.apache.org/maven2/dnsjava/dnsjava/) **[3.7.1](https://repo.maven.apache.org/maven2/dnsjava/dnsjava/3.7.1)**
  - [io.github.classgraph](https://repo.maven.apache.org/maven2/io/github/classgraph/)
-    - [classgraph](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/) **[5.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/5.0.3)**
-    - [classgraph](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/) **[6.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/6.0.3)**
-    - [classgraph-base](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-base/) **[5.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-base/5.0.3)**
-    - [classgraph-base](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-base/) **[6.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-base/6.0.3)**
-    - [classgraph-classpath](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-classpath/) **[5.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-classpath/5.0.3)**
-    - [classgraph-classpath](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-classpath/) **[6.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-classpath/6.0.3)**
-    - [classgraph-vfs](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-vfs/) **[5.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-vfs/5.0.3)**
-    - [classgraph-vfs](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-vfs/) **[6.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-vfs/6.0.3)**
-    - [classgraph-viz](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-viz/) **[5.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-viz/5.0.3)**
-    - [classgraph-viz](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-viz/) **[6.0.3](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-viz/6.0.3)**
+    - [classgraph](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/) **[5.0.4](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/5.0.4)**
+    - [classgraph](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/) **[6.0.4](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/6.0.4)**
+    - [classgraph-base](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-base/) **[5.0.4](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-base/5.0.4)**
+    - [classgraph-base](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-base/) **[6.0.4](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-base/6.0.4)**
+    - [classgraph-classpath](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-classpath/) **[5.0.4](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-classpath/5.0.4)**
+    - [classgraph-classpath](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-classpath/) **[6.0.4](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-classpath/6.0.4)**
+    - [classgraph-vfs](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-vfs/) **[5.0.4](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-vfs/5.0.4)**
+    - [classgraph-vfs](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-vfs/) **[6.0.4](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-vfs/6.0.4)**
+    - [classgraph-viz](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-viz/) **[5.0.4](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-viz/5.0.4)**
+    - [classgraph-viz](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-viz/) **[6.0.4](https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph-viz/6.0.4)**
  - [jakarta.activation](https://repo.maven.apache.org/maven2/jakarta/activation/)
     - [jakarta.activation-api](https://repo.maven.apache.org/maven2/jakarta/activation/jakarta.activation-api/) **[1.2.2](https://repo.maven.apache.org/maven2/jakarta/activation/jakarta.activation-api/1.2.2)**
     - [jakarta.activation-api](https://repo.maven.apache.org/maven2/jakarta/activation/jakarta.activation-api/) **[2.1.4](https://repo.maven.apache.org/maven2/jakarta/activation/jakarta.activation-api/2.1.4)**
