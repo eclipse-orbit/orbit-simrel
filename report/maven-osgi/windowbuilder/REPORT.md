@@ -1,5 +1,13 @@
 # Target Platform: [windowbuilder](https://raw.githubusercontent.com/eclipse/windowbuilder/master/target-platform/mvn/wb-mvn.target)
 
+## Minor Updates
+ - [com.miglayout](https://repo.maven.apache.org/maven2/com/miglayout/)
+    - [miglayout-core](https://repo.maven.apache.org/maven2/com/miglayout/miglayout-core/) **[11.5.2](https://repo.maven.apache.org/maven2/com/miglayout/miglayout-core/11.5.2)** < [11.5.3](https://repo.maven.apache.org/maven2/com/miglayout/miglayout-core/11.5.3/)
+    - [miglayout-swing](https://repo.maven.apache.org/maven2/com/miglayout/miglayout-swing/) **[11.5.2](https://repo.maven.apache.org/maven2/com/miglayout/miglayout-swing/11.5.2)** < [11.5.3](https://repo.maven.apache.org/maven2/com/miglayout/miglayout-swing/11.5.3/)
+
+## Updates Applied
+[updated.target](updated.target)
+
 ## Content
  - [com.miglayout](https://repo.maven.apache.org/maven2/com/miglayout/)
     - [miglayout-core](https://repo.maven.apache.org/maven2/com/miglayout/miglayout-core/) **[11.5.2](https://repo.maven.apache.org/maven2/com/miglayout/miglayout-core/11.5.2)**
