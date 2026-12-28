@@ -275,7 +275,7 @@
  - [org.jspecify](https://repo.maven.apache.org/maven2/org/jspecify/)
     - [jspecify](https://repo.maven.apache.org/maven2/org/jspecify/jspecify/) **[1.0.1](https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.1)**
  - [org.mandas](https://repo.maven.apache.org/maven2/org/mandas/)
-    - [docker-client](https://repo.maven.apache.org/maven2/org/mandas/docker-client/) **[11.0.3](https://repo.maven.apache.org/maven2/org/mandas/docker-client/11.0.3)**
+    - [docker-client](https://repo.maven.apache.org/maven2/org/mandas/docker-client/) **[11.0.4](https://repo.maven.apache.org/maven2/org/mandas/docker-client/11.0.4)**
  - [org.mockito](https://repo.maven.apache.org/maven2/org/mockito/)
     - [mockito-junit-jupiter](https://repo.maven.apache.org/maven2/org/mockito/mockito-junit-jupiter/) **[5.25.0](https://repo.maven.apache.org/maven2/org/mockito/mockito-junit-jupiter/5.25.0)**
  - [org.mongodb](https://repo.maven.apache.org/maven2/org/mongodb/)
