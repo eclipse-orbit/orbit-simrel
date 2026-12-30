@@ -4,6 +4,9 @@
  - [com.miglayout](https://repo.maven.apache.org/maven2/com/miglayout/)
     - [miglayout-core](https://repo.maven.apache.org/maven2/com/miglayout/miglayout-core/) **[11.5.2](https://repo.maven.apache.org/maven2/com/miglayout/miglayout-core/11.5.2)** < [11.5.3](https://repo.maven.apache.org/maven2/com/miglayout/miglayout-core/11.5.3/)
     - [miglayout-swing](https://repo.maven.apache.org/maven2/com/miglayout/miglayout-swing/) **[11.5.2](https://repo.maven.apache.org/maven2/com/miglayout/miglayout-swing/11.5.2)** < [11.5.3](https://repo.maven.apache.org/maven2/com/miglayout/miglayout-swing/11.5.3/)
+ - [net.bytebuddy](https://repo.maven.apache.org/maven2/net/bytebuddy/)
+    - [byte-buddy](https://repo.maven.apache.org/maven2/net/bytebuddy/byte-buddy/) **[1.18.17](https://repo.maven.apache.org/maven2/net/bytebuddy/byte-buddy/1.18.17)** < [1.18.18](https://repo.maven.apache.org/maven2/net/bytebuddy/byte-buddy/1.18.18/)
+    - [byte-buddy-agent](https://repo.maven.apache.org/maven2/net/bytebuddy/byte-buddy-agent/) **[1.18.17](https://repo.maven.apache.org/maven2/net/bytebuddy/byte-buddy-agent/1.18.17)** < [1.18.18](https://repo.maven.apache.org/maven2/net/bytebuddy/byte-buddy-agent/1.18.18/)
 
 ## Updates Applied
 [updated.target](updated.target)
