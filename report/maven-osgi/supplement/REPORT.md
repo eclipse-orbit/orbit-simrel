@@ -42,8 +42,8 @@
     - [oshi-common](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-common/) **[7.9.1](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-common/7.9.1)**
     - [oshi-core](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-core/) **[7.9.1](https://repo.maven.apache.org/maven2/com/github/oshi/oshi-core/7.9.1)**
  - [com.github.weisj](https://repo.maven.apache.org/maven2/com/github/weisj/)
-    - [jsvg-slf4j](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg-slf4j/) **[2.2.0](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg-slf4j/2.2.0)**
-    - [jsvg-systemlogger](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg-systemlogger/) **[2.2.0](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg-systemlogger/2.2.0)**
+    - [jsvg-slf4j](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg-slf4j/) **[2.2.1](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg-slf4j/2.2.1)**
+    - [jsvg-systemlogger](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg-systemlogger/) **[2.2.1](https://repo.maven.apache.org/maven2/com/github/weisj/jsvg-systemlogger/2.2.1)**
  - [com.glazedlists](https://repo.maven.apache.org/maven2/com/glazedlists/)
     - [glazedlists](https://repo.maven.apache.org/maven2/com/glazedlists/glazedlists/) **[1.12.0](https://repo.maven.apache.org/maven2/com/glazedlists/glazedlists/1.12.0)**
  - [com.google.errorprone](https://repo.maven.apache.org/maven2/com/google/errorprone/)
