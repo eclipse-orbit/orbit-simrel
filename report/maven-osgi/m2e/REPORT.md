@@ -5,6 +5,8 @@
     - [logback-classic](https://repo.maven.apache.org/maven2/ch/qos/logback/logback-classic/) **[1.6.8](https://repo.maven.apache.org/maven2/ch/qos/logback/logback-classic/1.6.8)** < [1.6.10](https://repo.maven.apache.org/maven2/ch/qos/logback/logback-classic/1.6.10/)
  - [jaxen](https://repo.maven.apache.org/maven2/jaxen/)
     - [jaxen](https://repo.maven.apache.org/maven2/jaxen/jaxen/) **[2.1.0](https://repo.maven.apache.org/maven2/jaxen/jaxen/2.1.0)** < [2.1.1](https://repo.maven.apache.org/maven2/jaxen/jaxen/2.1.1/)
+ - [org.codehaus.woodstox](https://repo.maven.apache.org/maven2/org/codehaus/woodstox/)
+    - [stax2-api](https://repo.maven.apache.org/maven2/org/codehaus/woodstox/stax2-api/) **[4.3.2](https://repo.maven.apache.org/maven2/org/codehaus/woodstox/stax2-api/4.3.2)** < [4.3.3](https://repo.maven.apache.org/maven2/org/codehaus/woodstox/stax2-api/4.3.3/)
  - [org.eclipse.lemminx](https://repo.eclipse.org/service/rest/repository/browse/lemminx-maven2-releases/org/eclipse/lemminx/)
     - [org.eclipse.lemminx](https://repo.eclipse.org/service/rest/repository/browse/lemminx-maven2-releases/org/eclipse/lemminx/org.eclipse.lemminx/) **[0.40.0](https://repo.eclipse.org/service/rest/repository/browse/lemminx-maven2-releases/org/eclipse/lemminx/org.eclipse.lemminx/0.40.0)** < [0.40.1](https://repo.eclipse.org/service/rest/repository/browse/lemminx-maven2-releases/org/eclipse/lemminx/org.eclipse.lemminx/0.40.1/)
 

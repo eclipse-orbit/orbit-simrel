@@ -2976,7 +2976,7 @@ SPDX-License-Identifier: EPL-2.0
         <dependency>
           <groupId>org.codehaus.woodstox</groupId>
           <artifactId>stax2-api</artifactId>
-          <version>4.3.2</version>
+          <version>4.3.3</version>
           <type>jar</type>
         </dependency>
 
